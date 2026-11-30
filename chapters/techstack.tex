@@ -495,7 +495,7 @@ OpenMetadata has not yet been deployed at Amadori. To build and agree on the ont
 \subsection{A tool-independent representation of the domain: OKF}
 \label{subsec:okf}
 
-The Material Planning domain was described in OKF \cite{googlecloudokf2026, okfspec2026}, an open specification that represents knowledge as a directory of Markdown files with a YAML header. Each file describes one concept; the only mandatory field is its \texttt{type}, and relationships between concepts are expressed as ordinary Markdown links. Each file also uses two optional fields defined by the specification: \texttt{status}, which records the review state of the concept, and, for technical concepts, \texttt{resource}, a URI that identifies the corresponding asset. A custom field, added for this work, records the dimension of the concept.
+The Material Planning domain was described in OKF \cite{googlecloudokf2026, okfspec2026}, an open specification that represents knowledge as a directory of Markdown files with a YAML header. Each file describes one concept; the only mandatory field is its \texttt{type}, and relationships between concepts are expressed as ordinary Markdown links. Each file also uses two optional fields defined by the specification: \texttt{status}, which records the review state of the concept, and, for technical concepts, \texttt{resource}, a URI that identifies the corresponding asset.
 
 OKF was chosen for two reasons. First, it is readable and editable by business and technical users alike, yet structured enough to be converted into the format required by each consumer: the \texttt{description} and \texttt{synonyms} parameters in LookML, the business terminology in the agent's system instructions (\Cref{sec:system_instructions}), and, in the future, the glossary terms in OpenMetadata. The same definitions, written once, can therefore feed all the layers described in this chapter. Second, it allowed the ontology of the problem (\Cref{sec:business_glossary_ontology}) to be built and agreed with the business independently of the platform that will host it, so that the content does not depend on the tool.
 
@@ -528,19 +528,9 @@ Compared with the enterprise knowledge graph described in \Cref{sec:knowledge_gr
 OpenMetadata is an open-source metadata management platform whose entities are defined through standard JSON schemas, and which supports data discovery, governance, and data quality. In the target architecture, it would extend governance beyond the analytical layer through three capabilities:
 
 \begin{enumerate}
-    \item \textbf{A business glossary accessible to business users:} definitions would move from LookML parameters to a web-based catalog that requires no technical skills \cite{dama2024dmbok}. Data \& AI Champions in the planning, supply chain, and commercial functions could own terms, certify definitions, and approve changes without submitting pull requests to a Git repository.
+    \item \textbf{A business glossary accessible to business users:} definitions would move from LookML parameters to a web-based catalog that requires no technical skills \cite{dama2024dmbok}. Data \& AI Champions could own terms, certify definitions, and approve changes without submitting pull requests to a Git repository.
     \item \textbf{End-to-end lineage:} by connecting source systems to the assets that consume them, from the on-premises Oracle database through BigQuery to the views and Explores compiled by Looker, lineage would let engineering teams assess, before an upstream schema change, which Explores, dashboards, or forecasting workloads would be affected. Part of this lineage depends on the migration to production BigQuery: as long as data reaches the sandbox through a manual export, the link between Oracle and BigQuery cannot be derived automatically.
-    \item \textbf{A graph of metadata:} tables, pipelines, metric definitions, access policies, and glossary terms, together with their relationships, form a connected graph \cite{hogan2021knowledge} that makes data provenance and quality explicit and could serve as an additional grounding source for AI workflows. Unlike the enterprise knowledge graph of \Cref{sec:knowledge_graphs}, this graph describes data assets rather than business instances.
-\end{enumerate}
-
-Metadata would be ingested from Looker and from the underlying databases through the platform's connectors, reducing manual synchronization. Query compilation would remain in Looker, while enterprise-wide metadata governance would move to OpenMetadata, a further step toward federated Data Products.
-
-The OKF bundle would be the starting point for populating OpenMetadata, following four steps:
-\begin{enumerate}
-    \item \textbf{Review:} each concept is validated with the Data \& AI Champions. Its \texttt{status} field moves from \textit{draft} to \textit{verified}, which corresponds to the \textit{Approved} status of a glossary term in OpenMetadata.
-    \item \textbf{Glossary loading:} business concepts are converted into glossary terms, with definitions, synonyms, related terms, and owners, and loaded through the glossary import or the REST API.
-    \item \textbf{Technical ingestion:} tables, views, and Explores are not created by hand but ingested by the OpenMetadata connectors for Oracle, BigQuery, and Looker. The \texttt{resource} field of each technical concept identifies the corresponding asset, and its OKF description is used to complete the asset's documentation.
-    \item \textbf{Linking:} the links of the graph are translated into OpenMetadata relations. Glossary terms are assigned to the tables and columns that expose them, and intermediate forms become related terms or, where they correspond to a calculation step, lineage between assets.
+    \item \textbf{A graph of metadata:} tables, pipelines, metric definitions, access policies, and glossary terms, together with their relationships, form a connected graph \cite{hogan2021knowledge} that makes data provenance and quality explicit and could serve as an additional grounding source for AI workflows.
 \end{enumerate}
 
 \bigskip
