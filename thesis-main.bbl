@@ -153,6 +153,12 @@ Natalya~F. Noy and Deborah~L. McGuinness.
 \newblock Technical Report KSL-01-05, Stanford Knowledge Systems Laboratory,
   Stanford, CA, 2001.
 
+\bibitem{openmetadata2026}
+{OpenMetadata}.
+\newblock {OpenMetadata} documentation.
+\newblock \url{https://docs.open-metadata.org/}, 2026.
+\newblock Accessed: 2026-11-30.
+
 \bibitem{patel2023comparative}
 Dip~Bharatbhai Patel.
 \newblock Comparative analysis of data visualization tools: Tableau, power bi
