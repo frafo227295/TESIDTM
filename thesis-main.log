@@ -1,4 +1,4 @@
-This is pdfTeX, Version 3.141592653-2.6-1.40.29 (MiKTeX 26.5) (preloaded format=pdflatex 2026.10.15)  24 NOV 2026 15:07
+This is pdfTeX, Version 3.141592653-2.6-1.40.29 (MiKTeX 26.5) (preloaded format=pdflatex 2026.10.15)  26 NOV 2026 18:11
 entering extended mode
  restricted \write18 enabled.
  file:line:error style messages enabled.
@@ -556,7 +556,11 @@ File: tikzlibraryfit.code.tex 2026-08-01 v3.1.12 (3.1.12)
 File: tikzlibrarybackgrounds.code.tex 2026-08-01 v3.1.12 (3.1.12)
 \pgf@layerbox@background=\box70
 \pgf@layerboxsaved@background=\box71
-) (C:\Users\francesca.folli\AppData\Local\Programs\MiKTeX\tex/latex/todonotes\todonotes.sty
+) (C:\Users\francesca.folli\AppData\Local\Programs\MiKTeX\tex/generic/pgf/frontendlayer/tikz/libraries\tikzlibraryshapes.misc.code.tex
+File: tikzlibraryshapes.misc.code.tex 2026-08-01 v3.1.12 (3.1.12)
+ (C:\Users\francesca.folli\AppData\Local\Programs\MiKTeX\tex/generic/pgf/libraries/shapes\pgflibraryshapes.misc.code.tex
+File: pgflibraryshapes.misc.code.tex 2026-08-01 v3.1.12 (3.1.12)
+)) (C:\Users\francesca.folli\AppData\Local\Programs\MiKTeX\tex/latex/todonotes\todonotes.sty
 Package: todonotes 2024/01/05 v1.1.7 Todonotes source and documentation.
 Package: todonotes 2024/01/05
  (C:\Users\francesca.folli\AppData\Local\Programs\MiKTeX\tex/latex/xkeyval\xkeyval.sty
@@ -735,21 +739,20 @@ Overfull \hbox (3.10175pt too wide) in paragraph at lines 10--10
  \OT1/cmr/m/n/12 ex-poses only the cu-rated busi-ness names-paces de-fined in the LookML 
  []
 
-)
+[9
+
+])
 \tf@lof=\write6
 \openout6 = `thesis-main.lof'.
 
- [9
-
-]
 Package cleveref Info: loaded `english' language definitions on input line 26.
- [10
-
-] (thesis-main.lol)
+ [10] (thesis-main.lol)
 \tf@lol=\write7
 \openout7 = `thesis-main.lol'.
 
- [11]
+ [11
+
+]
 Package cleveref Info: loaded `english' language definitions on input line 29.
  [12
 
@@ -784,7 +787,7 @@ Overfull \hbox (0.2578pt too wide) in paragraph at lines 19--21
  []
 
 [3]
-<figures/supplychain.png, id=326, 1148.03906pt x 321.45094pt>
+<figures/supplychain.png, id=388, 1148.03906pt x 321.45094pt>
 File: figures/supplychain.png Graphic file (type png)
 <use figures/supplychain.png>
 Package pdftex.def Info: figures/supplychain.png  used on input line 32.
@@ -822,7 +825,7 @@ Overfull \hbox (2.71834pt too wide) in paragraph at lines 83--84
 []\OT1/cmr/m/n/12 The end-to-end ar-chi-tec-ture gov-ern-ing hori-zon rec-on-cil-i-a-tion, prod-uct archetype
  []
 
-<figures/decision_tree_mp.jpg, id=364, 2409.0pt x 1798.72pt>
+<figures/decision_tree_mp.jpg, id=426, 2409.0pt x 1798.72pt>
 File: figures/decision_tree_mp.jpg Graphic file (type jpg)
 <use figures/decision_tree_mp.jpg>
 Package pdftex.def Info: figures/decision_tree_mp.jpg  used on input line 87.
@@ -997,7 +1000,7 @@ Overfull \hbox (5.38866pt too wide) in paragraph at lines 398--399
 
 Package cleveref Info: loaded `english' language definitions on input line 420.
 [32]
-<figures/looker_explore.png, id=767, 1304.875pt x 815.045pt>
+<figures/looker_explore.png, id=829, 1304.875pt x 815.045pt>
 File: figures/looker_explore.png Graphic file (type png)
 <use figures/looker_explore.png>
 Package pdftex.def Info: figures/looker_explore.png  used on input line 423.
@@ -1019,14 +1022,14 @@ Overfull \hbox (11.11743pt too wide) in paragraph at lines 450--451
 \OT1/cmr/m/n/12 vert re-cur-ring op-er-a-tional ques-tions into saved, named an-a-lyt-i-cal views (\OT1/cmr/m/it/12 Looks\OT1/cmr/m/n/12 ),
  []
 
-<figures/looker_selfservice.png, id=781, 1926.19624pt x 816.04875pt>
+<figures/looker_selfservice.png, id=843, 1926.19624pt x 816.04875pt>
 File: figures/looker_selfservice.png Graphic file (type png)
 <use figures/looker_selfservice.png>
 Package pdftex.def Info: figures/looker_selfservice.png  used on input line 457.
 (pdftex.def)             Requested size: 418.25368pt x 177.19032pt.
 Package cleveref Info: loaded `english' language definitions on input line 463.
 [35 <./figures/looker_selfservice.png>]
-<figures/looker_look.png, id=788, 1009.52156pt x 712.16063pt>
+<figures/looker_look.png, id=850, 1009.52156pt x 712.16063pt>
 File: figures/looker_look.png Graphic file (type png)
 <use figures/looker_look.png>
 Package pdftex.def Info: figures/looker_look.png  used on input line 466.
@@ -1039,84 +1042,111 @@ Overfull \hbox (23.63745pt too wide) in paragraph at lines 497--498
 []\OT1/cmr/bx/n/12 Enterprise Knowl-edge Graph Con-struc-tion: \OT1/cmr/m/n/12 En-ter-prise meta-data entities---
  []
 
+Package cleveref Info: loaded `english' language definitions on input line 506.
+[38] (figures/okf_kg.tex
+Overfull \hbox (1.54866pt too wide) in paragraph at lines 45--45
+ [][]\OT1/cmtt/m/n/8 f[]material[]planning 
+ []
+
+
+Overfull \hbox (1.54866pt too wide) in paragraph at lines 46--46
+ [][]\OT1/cmtt/m/n/8 F[]MATERIAL[]PLANNING 
+ []
+
 )
-Package cleveref Info: loaded `english' language definitions on input line 36.
- [38]
-Package cleveref Info: loaded `english' language definitions on input line 36.
+Package cleveref Info: loaded `english' language definitions on input line 529.
  [39]
+Package cleveref Info: loaded `english' language definitions on input line 529.
+ [40])
+Package cleveref Info: loaded `english' language definitions on input line 36.
+ [41]
 \openout2 = `chapters/chatbot.aux'.
 
  (chapters/chatbot.tex
 Package cleveref Info: loaded `english' language definitions on input line 5.
- [40
+ [42
 
 
 
 
 ]
 Chapter 6.
-[41]
-<figures/chatwithdashboard.png, id=840, 1444.64719pt x 688.07062pt>
+[43]
+<figures/chatwithdashboard.png, id=927, 1444.64719pt x 688.07062pt>
 File: figures/chatwithdashboard.png Graphic file (type png)
 <use figures/chatwithdashboard.png>
-Package pdftex.def Info: figures/chatwithdashboard.png  used on input line 33.
+Package pdftex.def Info: figures/chatwithdashboard.png  used on input line 35.
 (pdftex.def)             Requested size: 418.25368pt x 199.2099pt.
-<figures/chatwithexplore.png, id=841, 1926.19624pt x 910.40125pt>
+<figures/chatwithexplore.png, id=928, 1926.19624pt x 910.40125pt>
 File: figures/chatwithexplore.png Graphic file (type png)
 <use figures/chatwithexplore.png>
-Package pdftex.def Info: figures/chatwithexplore.png  used on input line 40.
+Package pdftex.def Info: figures/chatwithexplore.png  used on input line 42.
 (pdftex.def)             Requested size: 418.25368pt x 197.67728pt.
-
-Underfull \hbox (badness 2547) in paragraph at lines 47--47
+Package cleveref Info: loaded `english' language definitions on input line 48.
+ [44]
+Package cleveref Info: loaded `english' language definitions on input line 48.
+ [45 <./figures/chatwithdashboard.png> <./figures/chatwithexplore.png (PNG copy)>]
+Underfull \hbox (badness 2547) in paragraph at lines 49--49
 []\OT1/cmr/bx/n/17.28 System In-struc-tions: En-cod-ing Do-main
  []
 
-Package cleveref Info: loaded `english' language definitions on input line 51.
-[42]
-Package cleveref Info: loaded `english' language definitions on input line 51.
- [43 <./figures/chatwithdashboard.png> <./figures/chatwithexplore.png (PNG copy)>]
-Package cleveref Info: loaded `english' language definitions on input line 71.
- [44]
-Package cleveref Info: loaded `english' language definitions on input line 88.
- [45]
-Underfull \vbox (badness 5417) has occurred while \output is active []
-
-Package cleveref Info: loaded `english' language definitions on input line 141.
- [46]
-Package cleveref Info: loaded `english' language definitions on input line 141.
+Package cleveref Info: loaded `english' language definitions on input line 65.
+[46]
+Package cleveref Info: loaded `english' language definitions on input line 80.
  [47]
-Package cleveref Info: loaded `english' language definitions on input line 155.
+Package cleveref Info: loaded `english' language definitions on input line 136.
  [48]
-Package cleveref Info: loaded `english' language definitions on input line 174.
+Package cleveref Info: loaded `english' language definitions on input line 136.
  [49]
-<figures/agent_chart_single.png, id=939, 563.85657pt x 278.54062pt>
+Package cleveref Info: loaded `english' language definitions on input line 152.
+ [50]
+Package cleveref Info: loaded `english' language definitions on input line 168.
+ [51]
+<figures/agent_chart_single.png, id=1025, 563.85657pt x 278.54062pt>
 File: figures/agent_chart_single.png Graphic file (type png)
 <use figures/agent_chart_single.png>
-Package pdftex.def Info: figures/agent_chart_single.png  used on input line 180.
+Package pdftex.def Info: figures/agent_chart_single.png  used on input line 182.
 (pdftex.def)             Requested size: 355.51817pt x 175.62602pt.
-<figures/agent_chart_log_empty.png, id=940, 562.35094pt x 275.52937pt>
+<figures/agent_chart_log_empty.png, id=1026, 562.35094pt x 275.52937pt>
 File: figures/agent_chart_log_empty.png Graphic file (type png)
 <use figures/agent_chart_log_empty.png>
-Package pdftex.def Info: figures/agent_chart_log_empty.png  used on input line 187.
+Package pdftex.def Info: figures/agent_chart_log_empty.png  used on input line 189.
 (pdftex.def)             Requested size: 355.51817pt x 174.18982pt.
-Package cleveref Info: loaded `english' language definitions on input line 215.
- [50 <./figures/agent_chart_single.png>]
-Package cleveref Info: loaded `english' language definitions on input line 215.
- [51 <./figures/agent_chart_log_empty.png>])
-Package cleveref Info: loaded `english' language definitions on input line 37.
+
+Underfull \vbox (badness 1888) has occurred while \output is active []
+
+Package cleveref Info: loaded `english' language definitions on input line 217.
  [52]
+Package cleveref Info: loaded `english' language definitions on input line 217.
+ [53 <./figures/agent_chart_single.png> <./figures/agent_chart_log_empty.png>])
+Package cleveref Info: loaded `english' language definitions on input line 37.
+ [54]
 \openout2 = `chapters/conclusions.aux'.
 
  (chapters/conclusions.tex
 Chapter 7.
-) [53
+[55
 
 
 
 
-] (thesis-main.bbl
+]
+Package cleveref Info: loaded `english' language definitions on input line 37.
+ [56]
+Underfull \vbox (badness 2941) has occurred while \output is active []
+
+Package cleveref Info: loaded `english' language definitions on input line 52.
+ [57]
+Underfull \hbox (badness 1728) in paragraph at lines 55--55
+[]\OT1/cmr/bx/n/14.4 Governance in Open-Meta-data and a pop-u-lated
+ []
+
+Package cleveref Info: loaded `english' language definitions on input line 62.
+[58])
+Package cleveref Info: loaded `english' language definitions on input line 38.
+ [59] (thesis-main.bbl
 Package cleveref Info: loaded `english' language definitions on input line 1.
- [54
+ [60
 
 
 
@@ -1145,7 +1175,7 @@ Underfull \hbox (badness 3179) in paragraph at lines 58--64
 \OT1/cmtt/m/n/12 conversational-[]analytics-[]looker-[]advanced-[]analytics$[]\OT1/cmr/m/n/12 , 2026.  Ac-
  []
 
-[55]
+[61]
 Underfull \hbox (badness 10000) in paragraph at lines 66--72
 \OT1/cmtt/m/n/12 cloud . google . com / looker / docs / conversational-[]analytics-[]overview$[]\OT1/cmr/m/n/12 ,
  []
@@ -1165,10 +1195,35 @@ Underfull \hbox (badness 10000) in paragraph at lines 74--81
 \OT1/cmtt/m/n/12 conversational-[]analytics-[]looker-[]data-[]agents$[]\OT1/cmr/m/n/12 , 2026.  Ac-cessed:
  []
 
-Package cleveref Info: loaded `english' language definitions on input line 133.
-[56])
+
+Underfull \hbox (badness 1014) in paragraph at lines 83--89
+[]\OT1/cmr/m/n/12 Google Cloud.  How the Open Knowl-edge For-mat can im-prove data
+ []
+
+
+Underfull \hbox (badness 1502) in paragraph at lines 83--89
+\OT1/cmr/m/n/12 shar-ing.  []$\OT1/cmtt/m/n/12 https : / / cloud . google . com / blog / products / data-[]analytics /
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 97--103
+[]\OT1/cmr/m/n/12 Kate Grinevskaja and Phil Mey-ers.  How to run
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 97--103
+\OT1/cmr/m/n/12 evals for con-ver-sa-tional an-a-lyt-ics agents.  []$\OT1/cmtt/m/n/12 https : / /
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 97--103
+\OT1/cmtt/m/n/12 cloud . google . com / blog / products / ai-[]machine-[]learning /
+ []
+
+Package cleveref Info: loaded `english' language definitions on input line 135.
+[62])
 Package cleveref Info: loaded `english' language definitions on input line 49.
- [57] (thesis-main.aux
+ [63] (thesis-main.aux
 Package cleveref Info: loaded `english' language definitions on input line 7.
  (chapters/introduction.aux) (chapters/context.aux) (chapters/demand.aux) (chapters/architecture.aux) (chapters/techstack.aux) (chapters/chatbot.aux) (chapters/conclusions.aux))
  ***********
@@ -1176,20 +1231,20 @@ LaTeX2e <2026-06-01>
 L3 programming layer <2026-09-09>
  ***********
 Package rerunfilecheck Info: File `thesis-main.out' has not changed.
-(rerunfilecheck)             Checksum: D2FFB2BB5419F275679B8B1D46099472;8634.
+(rerunfilecheck)             Checksum: 08D199224A596BA4CCD9901A1504F421;11326.
  ) 
 Here is how much of TeX's memory you used:
- 28202 strings out of 467392
- 539172 string characters out of 5400778
- 1381602 words of memory out of 5000000
- 56639 multiletter control sequences out of 15000+600000
- 641037 words of font info for 88 fonts, out of 8000000 for 9000
+ 28972 strings out of 467392
+ 554923 string characters out of 5400778
+ 1390064 words of memory out of 5000000
+ 57364 multiletter control sequences out of 15000+600000
+ 641956 words of font info for 93 fonts, out of 8000000 for 9000
  1141 hyphenation exceptions out of 8191
- 107i,10n,108p,1370b,2493s stack positions out of 10000i,1000n,20000p,200000b,200000s
- <C:\Users\francesca.folli\AppData\Local\MiKTeX\fonts/pk/ljfour/jknappen/ec/dpi600\tctt1000.pk> <C:\Users\francesca.folli\AppData\Local\MiKTeX\fonts/pk/ljfour/jknappen/ec/dpi600\tcrm1200.pk><C:/Users/francesca.folli/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmbx10.pfb><C:/Users/francesca.folli/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmbx12.pfb><C:/Users/francesca.folli/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmbxti10.pfb><C:/Users/francesca.folli/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmcsc10.pfb><C:/Users/francesca.folli/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmmi12.pfb><C:/Users/francesca.folli/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmr10.pfb><C:/Users/francesca.folli/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmr12.pfb><C:/Users/francesca.folli/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmr17.pfb><C:/Users/francesca.folli/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmr6.pfb><C:/Users/francesca.folli/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmr8.pfb><C:/Users/francesca.folli/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmsl12.pfb><C:/Users/francesca.folli/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmti10.pfb><C:/Users/francesca.folli/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmti12.pfb><C:/Users/francesca.folli/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmtt10.pfb><C:/Users/francesca.folli/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmtt12.pfb><C:/Users/francesca.folli/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/latxfont/lcircle1.pfb>
-Output written on thesis-main.pdf (69 pages, 2785908 bytes).
+ 107i,12n,108p,1370b,2493s stack positions out of 10000i,1000n,20000p,200000b,200000s
+ <C:\Users\francesca.folli\AppData\Local\MiKTeX\fonts/pk/ljfour/jknappen/ec/dpi600\tctt1000.pk> <C:\Users\francesca.folli\AppData\Local\MiKTeX\fonts/pk/ljfour/jknappen/ec/dpi600\tcrm1200.pk><C:/Users/francesca.folli/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmbx10.pfb><C:/Users/francesca.folli/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmbx12.pfb><C:/Users/francesca.folli/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmbxti10.pfb><C:/Users/francesca.folli/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmcsc10.pfb><C:/Users/francesca.folli/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmmi12.pfb><C:/Users/francesca.folli/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmr10.pfb><C:/Users/francesca.folli/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmr12.pfb><C:/Users/francesca.folli/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmr17.pfb><C:/Users/francesca.folli/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmr6.pfb><C:/Users/francesca.folli/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmr8.pfb><C:/Users/francesca.folli/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmsl12.pfb><C:/Users/francesca.folli/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmsy8.pfb><C:/Users/francesca.folli/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmti10.pfb><C:/Users/francesca.folli/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmti12.pfb><C:/Users/francesca.folli/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmtt10.pfb><C:/Users/francesca.folli/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmtt12.pfb><C:/Users/francesca.folli/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmtt8.pfb><C:/Users/francesca.folli/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/latxfont/lcircle1.pfb>
+Output written on thesis-main.pdf (75 pages, 2861052 bytes).
 PDF statistics:
- 1162 PDF objects out of 1200 (max. 8388607)
- 429 named destinations out of 1000 (max. 500000)
- 354 words of extra memory for PDF output out of 10000 (max. 10000000)
+ 1304 PDF objects out of 1440 (max. 8388607)
+ 458 named destinations out of 1000 (max. 500000)
+ 442 words of extra memory for PDF output out of 10000 (max. 10000000)
 
