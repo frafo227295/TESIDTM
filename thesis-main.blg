@@ -19,44 +19,44 @@ Reallocating 'name_of_file' (item size: 1) to 6 items.
 The style file: plain.bst
 Reallocating 'name_of_file' (item size: 1) to 13 items.
 Database file #1: bibliography.bib
-You've used 28 entries,
+You've used 30 entries,
             2118 wiz_defined-function locations,
-            656 strings with 9365 characters,
-and the built_in function-call counts, 8093 in all, are:
-= -- 760
-> -- 457
+            665 strings with 10251 characters,
+and the built_in function-call counts, 9443 in all, are:
+= -- 858
+> -- 613
 < -- 2
-+ -- 188
-- -- 156
-* -- 497
-:= -- 1438
-add.period$ -- 95
-call.type$ -- 28
-change.case$ -- 154
++ -- 250
+- -- 216
+* -- 629
+:= -- 1684
+add.period$ -- 101
+call.type$ -- 30
+change.case$ -- 190
 chr.to.int$ -- 0
-cite$ -- 28
-duplicate$ -- 273
-empty$ -- 619
-format.name$ -- 156
-if$ -- 1652
+cite$ -- 30
+duplicate$ -- 301
+empty$ -- 675
+format.name$ -- 216
+if$ -- 1900
 int.to.chr$ -- 0
-int.to.str$ -- 28
-missing$ -- 26
-newline$ -- 153
-num.names$ -- 56
-pop$ -- 214
+int.to.str$ -- 30
+missing$ -- 28
+newline$ -- 163
+num.names$ -- 60
+pop$ -- 258
 preamble$ -- 1
-purify$ -- 133
+purify$ -- 167
 quote$ -- 0
-skip$ -- 178
+skip$ -- 192
 stack$ -- 0
-substring$ -- 260
-swap$ -- 28
+substring$ -- 270
+swap$ -- 32
 text.length$ -- 2
 text.prefix$ -- 0
 top$ -- 0
-type$ -- 92
+type$ -- 100
 warning$ -- 0
-while$ -- 66
-width$ -- 30
-write$ -- 323
+while$ -- 70
+width$ -- 32
+write$ -- 343

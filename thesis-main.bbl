@@ -141,6 +141,15 @@ Patrick Lewis, Ethan Perez, Aleksandra Piktus, Fabio Petroni, Vladimir
 \newblock {\em Advances in Neural Information Processing Systems},
   33:9459--9474, 2020.
 
+\bibitem{li2023bird}
+Jinyang Li, Binyuan Hui, Ge~Qu, Jiaxi Yang, Binhua Li, Bowen Li, Bailin Wang,
+  Bowen Qin, Rongyu Cao, Ruiying Geng, Nan Huo, Xuanhe Zhou, Chenhao Ma,
+  Guoliang Li, Kevin C.~C. Chang, Fei Huang, Reynold Cheng, and Yongbin Li.
+\newblock Can {LLM} already serve as a database interface? {A} {BIg} bench for
+  large-scale database grounded text-to-{SQLs}.
+\newblock In {\em Advances in Neural Information Processing Systems (NeurIPS)},
+  2023.
+
 \bibitem{nonaka1995knowledge}
 Ikujiro Nonaka and Hirotaka Takeuchi.
 \newblock {\em The Knowledge-Creating Company: How Japanese Companies Create
@@ -182,5 +191,13 @@ James Richardson, Kurt Schlegel, Rita Sallam, Austin Kronz, and Julian Sun.
 \newblock Vega-lite: A grammar of interactive graphics.
 \newblock \url{https://vega.github.io/vega-lite/}, 2026.
 \newblock Accessed: 2026-11-05.
+
+\bibitem{yu2018spider}
+Tao Yu, Rui Zhang, Kai Yang, Michihiro Yasunaga, Dongxu Wang, Zifan Li, James
+  Ma, Irene Li, Qingning Yao, Shanelle Roman, Zilin Zhang, and Dragomir Radev.
+\newblock {Spider}: A large-scale human-labeled dataset for complex and
+  cross-domain semantic parsing and text-to-{SQL} task.
+\newblock In {\em Proceedings of the 2018 Conference on Empirical Methods in
+  Natural Language Processing (EMNLP)}, 2018.
 
 \end{thebibliography}
