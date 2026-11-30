@@ -29,22 +29,46 @@
 \contentsline {subsection}{\numberline {5.2.6}Semantic modeling for self-service exploration and AI enablement}{34}{subsection.5.2.6}%
 \contentsline {paragraph}{Enabling governed self-service Business Intelligence}{34}{section*.7}%
 \contentsline {paragraph}{Enabling grounded generative AI Agents}{37}{section*.8}%
-\contentsline {section}{\numberline {5.3}Metadata Architecture Roadmap}{37}{section.5.3}%
-\contentsline {chapter}{\numberline {6}Conversational Analytics with Gemini in Looker}{41}{chapter.6}%
-\contentsline {section}{\numberline {6.1}Introduction}{41}{section.6.1}%
-\contentsline {section}{\numberline {6.2}Looker Conversational Modalities}{42}{section.6.2}%
-\contentsline {section}{\numberline {6.3}System Instructions: Encoding Domain Knowledge}{44}{section.6.3}%
-\contentsline {paragraph}{Role and response policy}{44}{section*.9}%
-\contentsline {paragraph}{Business terminology}{44}{section*.10}%
-\contentsline {paragraph}{Default behaviors and filters}{45}{section*.11}%
-\contentsline {section}{\numberline {6.4}Verified Queries}{46}{section.6.4}%
-\contentsline {section}{\numberline {6.5}Iterative Tuning of the Agent}{48}{section.6.5}%
-\contentsline {paragraph}{From agent heuristics to the backend: the material type}{48}{section*.12}%
-\contentsline {paragraph}{Exact matches and the superset trap}{49}{section*.13}%
-\contentsline {paragraph}{Platform names: from an instruction to the model}{49}{section*.14}%
-\contentsline {section}{\numberline {6.6}Limits of Agent-Generated Charts}{49}{section.6.6}%
-\contentsline {paragraph}{What the documentation states}{50}{section*.15}%
-\contentsline {paragraph}{What the tests showed}{50}{section*.16}%
-\contentsline {paragraph}{Implications}{50}{section*.17}%
-\contentsline {section}{\numberline {6.7}Impact on the Data Office}{52}{section.6.7}%
-\contentsline {chapter}{\numberline {7}Conclusions}{53}{chapter.7}%
+\contentsline {section}{\numberline {5.3}Ontology and Metadata Roadmap}{37}{section.5.3}%
+\contentsline {subsection}{\numberline {5.3.1}A tool-independent representation of the domain: OKF}{38}{subsection.5.3.1}%
+\contentsline {subsection}{\numberline {5.3.2}From OKF to a knowledge graph}{39}{subsection.5.3.2}%
+\contentsline {subsection}{\numberline {5.3.3}The target platform: OpenMetadata}{39}{subsection.5.3.3}%
+\contentsline {chapter}{\numberline {6}Conversational Analytics with Gemini in Looker}{43}{chapter.6}%
+\contentsline {section}{\numberline {6.1}Introduction}{43}{section.6.1}%
+\contentsline {section}{\numberline {6.2}Looker Conversational Modalities}{44}{section.6.2}%
+\contentsline {section}{\numberline {6.3}System Instructions: Encoding Domain Knowledge}{46}{section.6.3}%
+\contentsline {paragraph}{Role and response policy}{46}{section*.9}%
+\contentsline {paragraph}{Business terminology}{46}{section*.10}%
+\contentsline {paragraph}{Default behaviors and filters}{47}{section*.11}%
+\contentsline {section}{\numberline {6.4}Verified Queries}{48}{section.6.4}%
+\contentsline {section}{\numberline {6.5}Iterative Tuning of the Agent}{50}{section.6.5}%
+\contentsline {paragraph}{From agent heuristics to the backend: the material type}{50}{section*.12}%
+\contentsline {paragraph}{Exact matches and the superset trap}{51}{section*.13}%
+\contentsline {paragraph}{Platform names: from an instruction to the model}{51}{section*.14}%
+\contentsline {section}{\numberline {6.6}Limits of Agent-Generated Charts}{51}{section.6.6}%
+\contentsline {paragraph}{What the documentation states}{52}{section*.15}%
+\contentsline {paragraph}{What the tests showed}{52}{section*.16}%
+\contentsline {paragraph}{Implications}{52}{section*.17}%
+\contentsline {section}{\numberline {6.7}Impact on the Data Office}{54}{section.6.7}%
+\contentsline {chapter}{\numberline {7}Conclusions}{55}{chapter.7}%
+\contentsline {section}{\numberline {7.1}Summary of the Contributions}{55}{section.7.1}%
+\contentsline {paragraph}{The semantic layer as a contract between data and its consumers}{55}{section*.18}%
+\contentsline {paragraph}{A conversational agent that depends on the semantic model}{56}{section*.19}%
+\contentsline {paragraph}{A tool-independent representation of the domain}{56}{section*.20}%
+\contentsline {paragraph}{The organizational dimension}{56}{section*.21}%
+\contentsline {section}{\numberline {7.2}Limitations}{57}{section.7.2}%
+\contentsline {paragraph}{A prototype setup}{57}{section*.22}%
+\contentsline {paragraph}{Gross requirements only}{57}{section*.23}%
+\contentsline {paragraph}{Open gaps in the semantic model}{57}{section*.24}%
+\contentsline {paragraph}{No quantitative evaluation of the agent}{57}{section*.25}%
+\contentsline {paragraph}{Limits of the agent's charts}{58}{section*.26}%
+\contentsline {paragraph}{Governance and knowledge graph not yet implemented}{58}{section*.27}%
+\contentsline {paragraph}{Scope}{58}{section*.28}%
+\contentsline {section}{\numberline {7.3}Future Developments}{58}{section.7.3}%
+\contentsline {paragraph}{From prototype to production}{58}{section*.29}%
+\contentsline {paragraph}{From gross to net requirements}{58}{section*.30}%
+\contentsline {paragraph}{Closing the gaps in the model}{58}{section*.31}%
+\contentsline {paragraph}{A systematic evaluation of the agent}{59}{section*.32}%
+\contentsline {paragraph}{Governance in OpenMetadata and a populated knowledge graph}{60}{section*.33}%
+\contentsline {paragraph}{Extension to other domains}{60}{section*.34}%
+\contentsline {section}{\numberline {7.4}Closing Remarks}{60}{section.7.4}%

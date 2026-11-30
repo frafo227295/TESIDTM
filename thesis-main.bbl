@@ -79,6 +79,28 @@ Darren Edge, Ha~Trinh, Aidan Newman, Joshua Christopher, Andrew Evans, Shenghao
   2026.
 \newblock Accessed: 2026-10-15.
 
+\bibitem{googlecloudokf2026}
+{Google Cloud}.
+\newblock How the {Open Knowledge Format} can improve data sharing.
+\newblock
+  \url{https://cloud.google.com/blog/products/data-analytics/how-the-open-knowledge-format-can-improve-data-sharing},
+  2026.
+\newblock Accessed: 2026-11-23.
+
+\bibitem{okfspec2026}
+{Google Cloud}.
+\newblock {Open Knowledge Format (OKF)} specification, version 0.3.
+\newblock \url{https://okf.md/}, 2026.
+\newblock Accessed: 2026-11-23.
+
+\bibitem{googlecloudprism2026}
+Kate Grinevskaja and Phil Meyers.
+\newblock How to run evals for conversational analytics agents.
+\newblock
+  \url{https://cloud.google.com/blog/products/ai-machine-learning/run-evals-for-conversational-analytics-agents-using-prism},
+  2026.
+\newblock Google Cloud Blog, published 2026-04-11. Accessed: 2026-11-24.
+
 \bibitem{gruber1993translation}
 Thomas~R. Gruber.
 \newblock A translation approach to portable ontology specifications.
@@ -106,6 +128,12 @@ Rob Kitchin.
   and Their Consequences}.
 \newblock SAGE Publications, London, 2014.
 
+\bibitem{lee2024mcssql}
+Dongjun Lee, Choongwon Park, Jaehyuk Kim, and Heesoo Park.
+\newblock {MCS-SQL}: Leveraging multiple prompts and multiple-choice selection
+  for text-to-{SQL} generation.
+\newblock \url{https://arxiv.org/abs/2405.07467}, 2024.
+
 \bibitem{Leonelli2016data}
 Sabina Leonelli.
 \newblock {\em Data-Centric Biology: A Philosophical Study}.
@@ -119,6 +147,15 @@ Patrick Lewis, Ethan Perez, Aleksandra Piktus, Fabio Petroni, Vladimir
 \newblock {\em Advances in Neural Information Processing Systems},
   33:9459--9474, 2020.
 
+\bibitem{li2023bird}
+Jinyang Li, Binyuan Hui, Ge~Qu, Jiaxi Yang, Binhua Li, Bowen Li, Bailin Wang,
+  Bowen Qin, Rongyu Cao, Ruiying Geng, Nan Huo, Xuanhe Zhou, Chenhao Ma,
+  Guoliang Li, Kevin C.~C. Chang, Fei Huang, Reynold Cheng, and Yongbin Li.
+\newblock Can {LLM} already serve as a database interface? {A} {BIg} bench for
+  large-scale database grounded text-to-{SQLs}.
+\newblock In {\em Advances in Neural Information Processing Systems (NeurIPS)},
+  2023.
+
 \bibitem{nonaka1995knowledge}
 Ikujiro Nonaka and Hirotaka Takeuchi.
 \newblock {\em The Knowledge-Creating Company: How Japanese Companies Create
@@ -130,6 +167,12 @@ Natalya~F. Noy and Deborah~L. McGuinness.
 \newblock Ontology development 101: A guide to creating your first ontology.
 \newblock Technical Report KSL-01-05, Stanford Knowledge Systems Laboratory,
   Stanford, CA, 2001.
+
+\bibitem{openmetadata2026}
+{OpenMetadata}.
+\newblock {OpenMetadata} documentation.
+\newblock \url{https://docs.open-metadata.org/}, 2026.
+\newblock Accessed: 2026-11-30.
 
 \bibitem{patel2023comparative}
 Dip~Bharatbhai Patel.
@@ -154,5 +197,20 @@ James Richardson, Kurt Schlegel, Rita Sallam, Austin Kronz, and Julian Sun.
 \newblock Vega-lite: A grammar of interactive graphics.
 \newblock \url{https://vega.github.io/vega-lite/}, 2026.
 \newblock Accessed: 2026-11-05.
+
+\bibitem{xiang2025graphrag}
+Zhishang Xiang, Chuanjie Wu, Qinggang Zhang, Shengyuan Chen, Zijin Hong, Xiao
+  Huang, and Jinsong Su.
+\newblock When to use graphs in {RAG}: A comprehensive analysis for graph
+  retrieval-augmented generation.
+\newblock \url{https://arxiv.org/abs/2506.05690}, 2025.
+
+\bibitem{yu2018spider}
+Tao Yu, Rui Zhang, Kai Yang, Michihiro Yasunaga, Dongxu Wang, Zifan Li, James
+  Ma, Irene Li, Qingning Yao, Shanelle Roman, Zilin Zhang, and Dragomir Radev.
+\newblock {Spider}: A large-scale human-labeled dataset for complex and
+  cross-domain semantic parsing and text-to-{SQL} task.
+\newblock In {\em Proceedings of the 2018 Conference on Empirical Methods in
+  Natural Language Processing (EMNLP)}, 2018.
 
 \end{thebibliography}
