@@ -1,4 +1,4 @@
-This is pdfTeX, Version 3.141592653-2.6-1.40.29 (MiKTeX 26.5) (preloaded format=pdflatex 2026.10.15)  30 NOV 2026 20:33
+This is pdfTeX, Version 3.141592653-2.6-1.40.29 (MiKTeX 26.5) (preloaded format=pdflatex 2026.10.15)  30 NOV 2026 20:37
 entering extended mode
  restricted \write18 enabled.
  %&-line parsing enabled.
@@ -1031,7 +1031,7 @@ File: ulasy.fd 1998/08/17 v2.2e LaTeX symbol font definitions
 \tf@toc=\write5
 \openout5 = `thesis-main.toc'.
 
-Package cleveref Info: loaded `english' language definitions on input line 25.
+Package cleveref Info: loaded `english' language definitions on input line 26.
  [8] (thesis-main.lof
 Package cleveref Info: loaded `english' language definitions on input line 1.
 
@@ -1046,7 +1046,7 @@ he LookML
 \tf@lof=\write6
 \openout6 = `thesis-main.lof'.
 
-Package cleveref Info: loaded `english' language definitions on input line 26.
+Package cleveref Info: loaded `english' language definitions on input line 27.
  [10] (thesis-main.lol)
 \tf@lol=\write7
 \openout7 = `thesis-main.lol'.
@@ -1054,7 +1054,7 @@ Package cleveref Info: loaded `english' language definitions on input line 26.
  [11
 
 ]
-Package cleveref Info: loaded `english' language definitions on input line 29.
+Package cleveref Info: loaded `english' language definitions on input line 30.
  [12
 
 ]
@@ -1074,7 +1074,7 @@ Package cleveref Info: loaded `english' language definitions on input line 51.
 [2]
 Package cleveref Info: loaded `english' language definitions on input line 71.
  [3])
-Package cleveref Info: loaded `english' language definitions on input line 32.
+Package cleveref Info: loaded `english' language definitions on input line 33.
  [4]
 \openout2 = `chapters/context.aux'.
 
@@ -1116,7 +1116,7 @@ l Plan-ning en-gine|which
  []
 
 )
-Package cleveref Info: loaded `english' language definitions on input line 33.
+Package cleveref Info: loaded `english' language definitions on input line 34.
  [8]
 \openout2 = `chapters/demand.aux'.
 
@@ -1150,7 +1150,7 @@ Underfull \vbox (badness 10000) has occurred while \output is active []
 Package cleveref Info: loaded `english' language definitions on input line 123.
 
  [13])
-Package cleveref Info: loaded `english' language definitions on input line 34.
+Package cleveref Info: loaded `english' language definitions on input line 35.
 
 [14]
 \openout2 = `chapters/architecture.aux'.
@@ -1244,7 +1244,7 @@ Overfull \hbox (21.77533pt too wide) in paragraph at lines 210--217
 Package cleveref Info: loaded `english' language definitions on input line 217.
 
 [21])
-Package cleveref Info: loaded `english' language definitions on input line 35.
+Package cleveref Info: loaded `english' language definitions on input line 36.
  [22]
 \openout2 = `chapters/techstack.aux'.
 
@@ -1408,9 +1408,9 @@ Package cleveref Info: loaded `english' language definitions on input line 534.
 Package cleveref Info: loaded `english' language definitions on input line 534.
 
  [42])
-Package cleveref Info: loaded `english' language definitions on input line 36.
+Package cleveref Info: loaded `english' language definitions on input line 37.
  [43]
-Package cleveref Info: loaded `english' language definitions on input line 36.
+Package cleveref Info: loaded `english' language definitions on input line 37.
  [44]
 \openout2 = `chapters/chatbot.aux'.
 
@@ -1479,7 +1479,7 @@ Package cleveref Info: loaded `english' language definitions on input line 217.
 
 
 [55 <./figures/agent_chart_single.png> <./figures/agent_chart_log_empty.png>])
-Package cleveref Info: loaded `english' language definitions on input line 37.
+Package cleveref Info: loaded `english' language definitions on input line 38.
 
 [56]
 \openout2 = `chapters/conclusions.aux'.
@@ -1504,7 +1504,7 @@ Underfull \hbox (badness 1728) in paragraph at lines 55--55
 
 Package cleveref Info: loaded `english' language definitions on input line 62.
 [60])
-Package cleveref Info: loaded `english' language definitions on input line 38.
+Package cleveref Info: loaded `english' language definitions on input line 39.
  [61] (thesis-main.bbl
 Package cleveref Info: loaded `english' language definitions on input line 1.
  [62
@@ -1605,7 +1605,7 @@ t/m/n/12 https : / / docs .
 Package cleveref Info: loaded `english' language definitions on input line 202.
 
 [65])
-Package cleveref Info: loaded `english' language definitions on input line 49.
+Package cleveref Info: loaded `english' language definitions on input line 50.
  [66] (thesis-main.aux
 Package cleveref Info: loaded `english' language definitions on input line 7.
  (chapters/introduction.aux) (chapters/context.aux)
@@ -1625,7 +1625,7 @@ Here is how much of TeX's memory you used:
  57382 multiletter control sequences out of 15000+600000
  641956 words of font info for 93 fonts, out of 8000000 for 9000
  1141 hyphenation exceptions out of 8191
- 107i,12n,108p,1324b,2493s stack positions out of 10000i,1000n,20000p,200000b,200000s
+ 107i,12n,108p,1902b,2493s stack positions out of 10000i,1000n,20000p,200000b,200000s
  <C:\Users\francesca.folli\AppData\Local\MiKTeX\fonts/pk/ljfour/jknappen/ec/d
 pi600\tctt1000.pk> <C:\Users\francesca.folli\AppData\Local\MiKTeX\fonts/pk/ljfo
 ur/jknappen/ec/dpi600\tcrm1200.pk><C:/Users/francesca.folli/AppData/Local/Progr
@@ -1651,7 +1651,7 @@ olli/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmtt10.pfb><C
 ts/cm/cmtt12.pfb><C:/Users/francesca.folli/AppData/Local/Programs/MiKTeX/fonts/
 type1/public/amsfonts/cm/cmtt8.pfb><C:/Users/francesca.folli/AppData/Local/Prog
 rams/MiKTeX/fonts/type1/public/amsfonts/latxfont/lcircle1.pfb>
-Output written on thesis-main.pdf (78 pages, 2880599 bytes).
+Output written on thesis-main.pdf (78 pages, 2882223 bytes).
 PDF statistics:
  1369 PDF objects out of 1440 (max. 8388607)
  469 named destinations out of 1000 (max. 500000)
