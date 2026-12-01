@@ -23,7 +23,7 @@ Producing correct figures, however, is not enough: the output is stored in table
 Large Language Models (LLMs) appear to offer a direct solution: an interface in which users ask questions in natural language and receive answers computed on enterprise data.
 The most immediate implementation, a model that translates questions into SQL over the physical tables (\textit{Text-to-SQL}), has well-known limits.
 Benchmarks such as Spider and BIRD show that generating correct queries over realistic databases remains difficult, especially when the answer depends on domain knowledge that is not visible in the schema \cite{yu2018spider, li2023bird}.
-In an enterprise setting, an error of this kind does not produce an obviously wrong answer but a plausible number computed with the wrong join, aggregation, or filter.
+In an enterprise setting, an error of this kind does not produce an obviously wrong answer: the model 	extit{hallucinates} a plausible number computed with the wrong join, aggregation, or filter, and nothing in the answer signals that it is wrong.
 The reliability of a conversational interface therefore depends less on the language model than on what the model is given to work with: certified definitions of business metrics, explicit relationships between concepts, and a governed perimeter of accessible data \cite{potturi2025demystifying, hilger2026bridging}.
 This thesis refers to these elements as the \textit{semantic foundations} of conversational analytics.
 
