@@ -1,4 +1,4 @@
-This is pdfTeX, Version 3.141592653-2.6-1.40.29 (MiKTeX 26.5) (preloaded format=pdflatex 2026.10.15)  1 DEC 2026 15:22
+This is pdfTeX, Version 3.141592653-2.6-1.40.29 (MiKTeX 26.5) (preloaded format=pdflatex 2026.10.15)  1 DEC 2026 15:26
 entering extended mode
  restricted \write18 enabled.
  %&-line parsing enabled.
@@ -1492,17 +1492,15 @@ Chapter 7.
 
 
 ]
-Package cleveref Info: loaded `english' language definitions on input line 37.
+Package cleveref Info: loaded `english' language definitions on input line 30.
  [58]
-Underfull \vbox (badness 2941) has occurred while \output is active []
-
 Package cleveref Info: loaded `english' language definitions on input line 52.
  [59]
-Underfull \hbox (badness 1728) in paragraph at lines 55--55
+Underfull \hbox (badness 1728) in paragraph at lines 58--58
 []\OT1/cmr/bx/n/14.4 Governance in Open-Meta-data and a pop-u-lated
  []
 
-Package cleveref Info: loaded `english' language definitions on input line 62.
+Package cleveref Info: loaded `english' language definitions on input line 63.
 [60])
 Package cleveref Info: loaded `english' language definitions on input line 39.
  [61] (thesis-main.bbl
@@ -1619,13 +1617,13 @@ Package rerunfilecheck Info: File `thesis-main.out' has not changed.
 (rerunfilecheck)             Checksum: 91D5276901E03687E446AA54E44BC7C9;11943.
  ) 
 Here is how much of TeX's memory you used:
- 28991 strings out of 467392
- 557088 string characters out of 5400778
+ 28992 strings out of 467392
+ 557099 string characters out of 5400778
  1390445 words of memory out of 5000000
  57376 multiletter control sequences out of 15000+600000
  641956 words of font info for 93 fonts, out of 8000000 for 9000
  1141 hyphenation exceptions out of 8191
- 107i,12n,108p,1902b,2493s stack positions out of 10000i,1000n,20000p,200000b,200000s
+ 107i,12n,108p,1948b,2493s stack positions out of 10000i,1000n,20000p,200000b,200000s
  <C:\Users\francesca.folli\AppData\Local\MiKTeX\fonts/pk/ljfour/jknappen/ec/d
 pi600\tctt1000.pk> <C:\Users\francesca.folli\AppData\Local\MiKTeX\fonts/pk/ljfo
 ur/jknappen/ec/dpi600\tcrm1200.pk><C:/Users/francesca.folli/AppData/Local/Progr
@@ -1651,9 +1649,9 @@ olli/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmtt10.pfb><C
 ts/cm/cmtt12.pfb><C:/Users/francesca.folli/AppData/Local/Programs/MiKTeX/fonts/
 type1/public/amsfonts/cm/cmtt8.pfb><C:/Users/francesca.folli/AppData/Local/Prog
 rams/MiKTeX/fonts/type1/public/amsfonts/latxfont/lcircle1.pfb>
-Output written on thesis-main.pdf (78 pages, 2877595 bytes).
+Output written on thesis-main.pdf (78 pages, 2878480 bytes).
 PDF statistics:
- 1355 PDF objects out of 1440 (max. 8388607)
- 467 named destinations out of 1000 (max. 500000)
+ 1357 PDF objects out of 1440 (max. 8388607)
+ 468 named destinations out of 1000 (max. 500000)
  466 words of extra memory for PDF output out of 10000 (max. 10000000)
 

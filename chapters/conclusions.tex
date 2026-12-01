@@ -4,14 +4,17 @@
 \label{chap:conclusions}
 %----------------------------------------------------------------------------------------
 
-This thesis started from a structural misalignment: enterprise data is written by operational systems to run day-to-day transactions, but it is later read to support decisions that those systems were never designed for. At Amadori S.p.A., this gap is particularly visible in planning. Rigid biological lead times, perishable products, and volatile retail demand make the translation of demand forecasts into material requirements a critical step, and the Material Planning engine described in \Cref{chap:demandforecast} was chosen as the domain in which to address it.
+This thesis started from a structural misalignment: enterprise data is written by operational systems to run day-to-day transactions, but it is later read to support decisions that those systems were never designed for. At Amadori S.p.A., this gap is particularly visible in planning. Rigid biological lead times, perishable products, and volatile retail demand make the translation of demand forecasts into material requirements a critical step, and Material Planning was chosen as the domain in which to address it.
 
-The work combined an architectural and organizational framework (\Cref{chap:architecture}) with its implementation on a concrete technological stack (\Cref{chap:techstack}): a semantic layer in Looker and LookML on top of the material requirements calculated by the engine, a tool-independent representation of the domain in the Open Knowledge Format, and a conversational agent built with Gemini in Looker (\Cref{chap:conversational_agent}). This chapter summarizes the main results, discusses the limitations of the work, and outlines how it can be extended.
+The work combined the design of the Material Planning engine (\Cref{chap:demandforecast}), which computes these requirements, with an architectural and organizational framework (\Cref{chap:architecture}) with its implementation on a concrete technological stack (\Cref{chap:techstack}): a semantic layer in Looker and LookML on top of the material requirements calculated by the engine, a tool-independent representation of the domain in the Open Knowledge Format, and a conversational agent built with Gemini in Looker (\Cref{chap:conversational_agent}). This chapter summarizes the main results, discusses the limitations of the work, and outlines how it can be extended.
 
 %----------------------------------------------------------------------------------------
 \section{Summary of the Contributions}
 \label{sec:conclusions_contributions}
 %----------------------------------------------------------------------------------------
+
+\paragraph{An engine for material requirements}
+The Material Planning engine of \Cref{chap:demandforecast} replaces a largely manual estimation with a daily calculation of gross requirements for ingredients, packaging, and labels. It reconciles three planning horizons (the production plan, the demand forecast, and the budget), applies the Bill of Materials explosion rules of the three product types, and allocates requirements to production and shipping platforms, while keeping the link between each material quantity and the finished articles from which it originates. Its output is the basis on which the semantic layer and the agent are built.
 
 \paragraph{The semantic layer as a contract between data and its consumers}
 The LookML model of \Cref{sec:looker_lookml} turns the output of the Material Planning engine into a small catalog of certified business fields. Each metric is defined once and reused by every Explore, Look, dashboard, and agent, following the DRY principle. Because the definitions are separate from the physical storage, the same model can move from the BigQuery sandbox to Oracle and later to production BigQuery mainly by changing its connection, without affecting the consumers.
