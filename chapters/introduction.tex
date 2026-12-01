@@ -29,7 +29,7 @@ The reliability of a conversational interface therefore depends less on the lang
 This thesis refers to these elements as the \textit{semantic foundations} of conversational analytics.
 
 %----------------------------------------------------------------------------------------
-\section[Objectives and Research Questions]{Objectives and Research Questions}
+\section[Objectives, Scope, and Approach]{Objectives, Scope, and Approach}
 \label{sec:intro_objectives}
 
 The objective of this thesis is to design and implement the semantic foundations needed to make enterprise data accessible through a conversational agent, and to verify in a real domain what these foundations make possible and what they leave open.
@@ -42,11 +42,7 @@ The work is guided by three research questions:
     \item[\textbf{RQ3}] How can the knowledge of a business domain be represented independently of the tools that use it, and which organizational changes are required to govern it?
 \end{enumerate}
 
-%----------------------------------------------------------------------------------------
-\section[Scope and Approach]{Scope and Approach}
-\label{sec:intro_scope}
-
-The work follows a case study approach and is limited to a single domain, Material Planning, chosen because of its operational relevance and because its output, the gross material requirement, is well defined but difficult to explore without technical support.
+To answer these questions, the work follows a case study approach and is limited to a single domain, Material Planning, chosen because of its operational relevance and because its output, the gross material requirement, is well defined but difficult to explore without technical support.
 The demand forecasting models that feed the engine are described only as far as needed to understand its inputs; their evaluation is outside the scope of this thesis.
 
 The implementation is based on Looker, the business intelligence platform adopted by the company.
@@ -58,18 +54,6 @@ The semantic model and the agent were developed on real data, exported from the 
 The agent was refined iteratively, by analyzing its reasoning traces on test questions and correcting either its instructions or the data model.
 The evaluation is therefore qualitative: the thesis shows which errors were found and how they were addressed, but does not measure the agent's accuracy on a predefined set of questions.
 The computation of net requirements and the deployment of a metadata platform are part of the roadmap and are discussed as future work.
-
-%----------------------------------------------------------------------------------------
-\section[Contributions]{Contributions}
-\label{sec:intro_contributions}
-
-The thesis makes four contributions:
-\begin{itemize}
-    \item \textbf{A semantic layer for Material Planning.} A LookML model that exposes the output of the engine as a small set of certified dimensions and measures, defined once and reused by every Explore, Look, dashboard, and agent, and separated from the physical storage so that it can follow the migration of the data platform (RQ1).
-    \item \textbf{A conversational agent grounded in the semantic layer.} A Gemini in Looker data agent configured with system instructions and verified queries, together with an analysis of how its reasoning traces were used to find missing concepts and move them into the data model (RQ2).
-    \item \textbf{A tool-independent representation of the domain.} A description of Material Planning in OKF, organized into business concepts, intermediate steps of the calculation, and technical assets, and converted into a knowledge graph that links a business question to the data that answers it (RQ3).
-    \item \textbf{An organizational model.} A definition of the roles of the Data \& AI Champions and of the Data Office in maintaining the semantic assets on which self-service analytics and the agent depend (RQ3).
-\end{itemize}
 
 %----------------------------------------------------------------------------------------
 \section[Structure of the Thesis]{Structure of the Thesis}

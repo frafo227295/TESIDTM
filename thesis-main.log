@@ -1,4 +1,4 @@
-This is pdfTeX, Version 3.141592653-2.6-1.40.29 (MiKTeX 26.5) (preloaded format=pdflatex 2026.10.15)  30 NOV 2026 20:42
+This is pdfTeX, Version 3.141592653-2.6-1.40.29 (MiKTeX 26.5) (preloaded format=pdflatex 2026.10.15)  1 DEC 2026 15:15
 entering extended mode
  restricted \write18 enabled.
  %&-line parsing enabled.
@@ -1069,10 +1069,10 @@ Underfull \vbox (badness 1033) has occurred while \output is active []
 
 
 ]
-Package cleveref Info: loaded `english' language definitions on input line 51.
+Package cleveref Info: loaded `english' language definitions on input line 47.
 
 [2]
-Package cleveref Info: loaded `english' language definitions on input line 71.
+Package cleveref Info: loaded `english' language definitions on input line 73.
  [3])
 Package cleveref Info: loaded `english' language definitions on input line 33.
  [4]
@@ -1097,7 +1097,7 @@ ed man-age-ment of par-ent flocks
 
 
 ]
-<figures/supplychain.png, id=445, 1148.03906pt x 321.45094pt>
+<figures/supplychain.png, id=434, 1148.03906pt x 321.45094pt>
 File: figures/supplychain.png Graphic file (type png)
 <use figures/supplychain.png>
 Package pdftex.def Info: figures/supplychain.png  used on input line 32.
@@ -1137,7 +1137,7 @@ Overfull \hbox (2.71834pt too wide) in paragraph at lines 83--84
 l-i-a-tion, prod-uct archetype
  []
 
-<figures/decision_tree_mp.jpg, id=482, 2409.0pt x 1798.72pt>
+<figures/decision_tree_mp.jpg, id=472, 2409.0pt x 1798.72pt>
 File: figures/decision_tree_mp.jpg Graphic file (type jpg)
 <use figures/decision_tree_mp.jpg>
 Package pdftex.def Info: figures/decision_tree_mp.jpg  used on input line 87.
@@ -1340,7 +1340,7 @@ Overfull \hbox (5.38866pt too wide) in paragraph at lines 399--400
 Package cleveref Info: loaded `english' language definitions on input line 421.
 
 [34]
-<figures/looker_explore.png, id=879, 1304.875pt x 815.045pt>
+<figures/looker_explore.png, id=869, 1304.875pt x 815.045pt>
 File: figures/looker_explore.png Graphic file (type png)
 <use figures/looker_explore.png>
 Package pdftex.def Info: figures/looker_explore.png  used on input line 424.
@@ -1368,7 +1368,7 @@ Overfull \hbox (11.11743pt too wide) in paragraph at lines 451--452
 -a-lyt-i-cal views (\OT1/cmr/m/it/12 Looks\OT1/cmr/m/n/12 ),
  []
 
-<figures/looker_selfservice.png, id=893, 1926.19624pt x 816.04875pt>
+<figures/looker_selfservice.png, id=883, 1926.19624pt x 816.04875pt>
 File: figures/looker_selfservice.png Graphic file (type png)
 <use figures/looker_selfservice.png>
 Package pdftex.def Info: figures/looker_selfservice.png  used on input line 458
@@ -1377,7 +1377,7 @@ Package pdftex.def Info: figures/looker_selfservice.png  used on input line 458
 Package cleveref Info: loaded `english' language definitions on input line 464.
 
 [37 <./figures/looker_selfservice.png>]
-<figures/looker_look.png, id=901, 1009.52156pt x 712.16063pt>
+<figures/looker_look.png, id=891, 1009.52156pt x 712.16063pt>
 File: figures/looker_look.png Graphic file (type png)
 <use figures/looker_look.png>
 Package pdftex.def Info: figures/looker_look.png  used on input line 467.
@@ -1422,12 +1422,12 @@ Package cleveref Info: loaded `english' language definitions on input line 5.
 ]
 Chapter 6.
 [45]
-<figures/chatwithdashboard.png, id=978, 1444.64719pt x 688.07062pt>
+<figures/chatwithdashboard.png, id=968, 1444.64719pt x 688.07062pt>
 File: figures/chatwithdashboard.png Graphic file (type png)
 <use figures/chatwithdashboard.png>
 Package pdftex.def Info: figures/chatwithdashboard.png  used on input line 35.
 (pdftex.def)             Requested size: 418.25368pt x 199.2099pt.
-<figures/chatwithexplore.png, id=979, 1926.19624pt x 910.40125pt>
+<figures/chatwithexplore.png, id=969, 1926.19624pt x 910.40125pt>
 File: figures/chatwithexplore.png Graphic file (type png)
 <use figures/chatwithexplore.png>
 Package pdftex.def Info: figures/chatwithexplore.png  used on input line 42.
@@ -1457,13 +1457,13 @@ Package cleveref Info: loaded `english' language definitions on input line 152.
 Package cleveref Info: loaded `english' language definitions on input line 168.
 
  [53]
-<figures/agent_chart_single.png, id=1076, 563.85657pt x 278.54062pt>
+<figures/agent_chart_single.png, id=1066, 563.85657pt x 278.54062pt>
 File: figures/agent_chart_single.png Graphic file (type png)
 <use figures/agent_chart_single.png>
 Package pdftex.def Info: figures/agent_chart_single.png  used on input line 182
 .
 (pdftex.def)             Requested size: 355.51817pt x 175.62602pt.
-<figures/agent_chart_log_empty.png, id=1077, 562.35094pt x 275.52937pt>
+<figures/agent_chart_log_empty.png, id=1067, 562.35094pt x 275.52937pt>
 File: figures/agent_chart_log_empty.png Graphic file (type png)
 <use figures/agent_chart_log_empty.png>
 Package pdftex.def Info: figures/agent_chart_log_empty.png  used on input line 
@@ -1616,13 +1616,13 @@ LaTeX2e <2026-06-01>
 L3 programming layer <2026-09-09>
  ***********
 Package rerunfilecheck Info: File `thesis-main.out' has not changed.
-(rerunfilecheck)             Checksum: 78A88F5EB71F4EE24AD0910691E9DDBA;12224.
+(rerunfilecheck)             Checksum: 91D5276901E03687E446AA54E44BC7C9;11943.
  ) 
 Here is how much of TeX's memory you used:
- 28995 strings out of 467392
- 557202 string characters out of 5400778
- 1389610 words of memory out of 5000000
- 57382 multiletter control sequences out of 15000+600000
+ 28987 strings out of 467392
+ 557060 string characters out of 5400778
+ 1390445 words of memory out of 5000000
+ 57376 multiletter control sequences out of 15000+600000
  641956 words of font info for 93 fonts, out of 8000000 for 9000
  1141 hyphenation exceptions out of 8191
  107i,12n,108p,1902b,2493s stack positions out of 10000i,1000n,20000p,200000b,200000s
@@ -1651,9 +1651,9 @@ olli/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmtt10.pfb><C
 ts/cm/cmtt12.pfb><C:/Users/francesca.folli/AppData/Local/Programs/MiKTeX/fonts/
 type1/public/amsfonts/cm/cmtt8.pfb><C:/Users/francesca.folli/AppData/Local/Prog
 rams/MiKTeX/fonts/type1/public/amsfonts/latxfont/lcircle1.pfb>
-Output written on thesis-main.pdf (78 pages, 2879977 bytes).
+Output written on thesis-main.pdf (78 pages, 2877583 bytes).
 PDF statistics:
- 1362 PDF objects out of 1440 (max. 8388607)
- 465 named destinations out of 1000 (max. 500000)
- 482 words of extra memory for PDF output out of 10000 (max. 10000000)
+ 1352 PDF objects out of 1440 (max. 8388607)
+ 463 named destinations out of 1000 (max. 500000)
+ 466 words of extra memory for PDF output out of 10000 (max. 10000000)
 
