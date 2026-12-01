@@ -1,4 +1,4 @@
-This is pdfTeX, Version 3.141592653-2.6-1.40.29 (MiKTeX 26.5) (preloaded format=pdflatex 2026.10.15)  1 DEC 2026 15:19
+This is pdfTeX, Version 3.141592653-2.6-1.40.29 (MiKTeX 26.5) (preloaded format=pdflatex 2026.10.15)  1 DEC 2026 15:22
 entering extended mode
  restricted \write18 enabled.
  %&-line parsing enabled.
@@ -1069,11 +1069,11 @@ Underfull \vbox (badness 1033) has occurred while \output is active []
 
 
 ]
-Package cleveref Info: loaded `english' language definitions on input line 47.
+Package cleveref Info: loaded `english' language definitions on input line 49.
 
-[2]
-Package cleveref Info: loaded `english' language definitions on input line 72.
- [3])
+[2])
+Package cleveref Info: loaded `english' language definitions on input line 33.
+ [3]
 Package cleveref Info: loaded `english' language definitions on input line 33.
  [4]
 \openout2 = `chapters/context.aux'.
@@ -1097,7 +1097,7 @@ ed man-age-ment of par-ent flocks
 
 
 ]
-<figures/supplychain.png, id=433, 1148.03906pt x 321.45094pt>
+<figures/supplychain.png, id=437, 1148.03906pt x 321.45094pt>
 File: figures/supplychain.png Graphic file (type png)
 <use figures/supplychain.png>
 Package pdftex.def Info: figures/supplychain.png  used on input line 32.
@@ -1137,7 +1137,7 @@ Overfull \hbox (2.71834pt too wide) in paragraph at lines 83--84
 l-i-a-tion, prod-uct archetype
  []
 
-<figures/decision_tree_mp.jpg, id=471, 2409.0pt x 1798.72pt>
+<figures/decision_tree_mp.jpg, id=475, 2409.0pt x 1798.72pt>
 File: figures/decision_tree_mp.jpg Graphic file (type jpg)
 <use figures/decision_tree_mp.jpg>
 Package pdftex.def Info: figures/decision_tree_mp.jpg  used on input line 87.
@@ -1340,7 +1340,7 @@ Overfull \hbox (5.38866pt too wide) in paragraph at lines 399--400
 Package cleveref Info: loaded `english' language definitions on input line 421.
 
 [34]
-<figures/looker_explore.png, id=868, 1304.875pt x 815.045pt>
+<figures/looker_explore.png, id=872, 1304.875pt x 815.045pt>
 File: figures/looker_explore.png Graphic file (type png)
 <use figures/looker_explore.png>
 Package pdftex.def Info: figures/looker_explore.png  used on input line 424.
@@ -1368,7 +1368,7 @@ Overfull \hbox (11.11743pt too wide) in paragraph at lines 451--452
 -a-lyt-i-cal views (\OT1/cmr/m/it/12 Looks\OT1/cmr/m/n/12 ),
  []
 
-<figures/looker_selfservice.png, id=882, 1926.19624pt x 816.04875pt>
+<figures/looker_selfservice.png, id=886, 1926.19624pt x 816.04875pt>
 File: figures/looker_selfservice.png Graphic file (type png)
 <use figures/looker_selfservice.png>
 Package pdftex.def Info: figures/looker_selfservice.png  used on input line 458
@@ -1377,7 +1377,7 @@ Package pdftex.def Info: figures/looker_selfservice.png  used on input line 458
 Package cleveref Info: loaded `english' language definitions on input line 464.
 
 [37 <./figures/looker_selfservice.png>]
-<figures/looker_look.png, id=890, 1009.52156pt x 712.16063pt>
+<figures/looker_look.png, id=894, 1009.52156pt x 712.16063pt>
 File: figures/looker_look.png Graphic file (type png)
 <use figures/looker_look.png>
 Package pdftex.def Info: figures/looker_look.png  used on input line 467.
@@ -1422,12 +1422,12 @@ Package cleveref Info: loaded `english' language definitions on input line 5.
 ]
 Chapter 6.
 [45]
-<figures/chatwithdashboard.png, id=967, 1444.64719pt x 688.07062pt>
+<figures/chatwithdashboard.png, id=971, 1444.64719pt x 688.07062pt>
 File: figures/chatwithdashboard.png Graphic file (type png)
 <use figures/chatwithdashboard.png>
 Package pdftex.def Info: figures/chatwithdashboard.png  used on input line 35.
 (pdftex.def)             Requested size: 418.25368pt x 199.2099pt.
-<figures/chatwithexplore.png, id=968, 1926.19624pt x 910.40125pt>
+<figures/chatwithexplore.png, id=972, 1926.19624pt x 910.40125pt>
 File: figures/chatwithexplore.png Graphic file (type png)
 <use figures/chatwithexplore.png>
 Package pdftex.def Info: figures/chatwithexplore.png  used on input line 42.
@@ -1457,13 +1457,13 @@ Package cleveref Info: loaded `english' language definitions on input line 152.
 Package cleveref Info: loaded `english' language definitions on input line 168.
 
  [53]
-<figures/agent_chart_single.png, id=1065, 563.85657pt x 278.54062pt>
+<figures/agent_chart_single.png, id=1069, 563.85657pt x 278.54062pt>
 File: figures/agent_chart_single.png Graphic file (type png)
 <use figures/agent_chart_single.png>
 Package pdftex.def Info: figures/agent_chart_single.png  used on input line 182
 .
 (pdftex.def)             Requested size: 355.51817pt x 175.62602pt.
-<figures/agent_chart_log_empty.png, id=1066, 562.35094pt x 275.52937pt>
+<figures/agent_chart_log_empty.png, id=1070, 562.35094pt x 275.52937pt>
 File: figures/agent_chart_log_empty.png Graphic file (type png)
 <use figures/agent_chart_log_empty.png>
 Package pdftex.def Info: figures/agent_chart_log_empty.png  used on input line 
@@ -1619,8 +1619,8 @@ Package rerunfilecheck Info: File `thesis-main.out' has not changed.
 (rerunfilecheck)             Checksum: 91D5276901E03687E446AA54E44BC7C9;11943.
  ) 
 Here is how much of TeX's memory you used:
- 28987 strings out of 467392
- 557060 string characters out of 5400778
+ 28991 strings out of 467392
+ 557088 string characters out of 5400778
  1390445 words of memory out of 5000000
  57376 multiletter control sequences out of 15000+600000
  641956 words of font info for 93 fonts, out of 8000000 for 9000
@@ -1651,9 +1651,9 @@ olli/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmtt10.pfb><C
 ts/cm/cmtt12.pfb><C:/Users/francesca.folli/AppData/Local/Programs/MiKTeX/fonts/
 type1/public/amsfonts/cm/cmtt8.pfb><C:/Users/francesca.folli/AppData/Local/Prog
 rams/MiKTeX/fonts/type1/public/amsfonts/latxfont/lcircle1.pfb>
-Output written on thesis-main.pdf (78 pages, 2877225 bytes).
+Output written on thesis-main.pdf (78 pages, 2877595 bytes).
 PDF statistics:
- 1351 PDF objects out of 1440 (max. 8388607)
- 463 named destinations out of 1000 (max. 500000)
+ 1355 PDF objects out of 1440 (max. 8388607)
+ 467 named destinations out of 1000 (max. 500000)
  466 words of extra memory for PDF output out of 10000 (max. 10000000)
 

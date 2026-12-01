@@ -17,8 +17,8 @@ The result is a structural misalignment between the way data is generated and th
 This misalignment is particularly visible in planning at Amadori S.p.A., a vertically integrated Italian agri-food group whose core business is the poultry supply chain.
 Biological lead times make upstream production rigid, fresh products have a short shelf life, and retail demand changes with promotions, seasons, and holidays.
 In this context, the translation of demand forecasts into the materials needed for production is a critical step: procurement lead times for these components can span months, and a missing component can stop a production line.
-At Amadori, this step is performed by the Material Planning engine, which computes daily gross material requirements from the production plan, the demand forecast, and the budget.
-Its output is technically correct, but it is stored in tables whose structure, codes, and calculation rules are known to few people.
+To support this step, the Material Planning project, of which this thesis is part, developed an engine that computes daily gross material requirements from the production plan, the demand forecast, and the budget, replacing a largely manual estimation.
+Producing correct figures, however, is not enough: the output is stored in tables whose structure, codes, and calculation rules are known to few people.
 
 Large Language Models (LLMs) appear to offer a direct solution: an interface in which users ask questions in natural language and receive answers computed on enterprise data.
 The most immediate implementation, a model that translates questions into SQL over the physical tables (\textit{Text-to-SQL}), has well-known limits.
@@ -31,17 +31,16 @@ This thesis refers to these elements as the \textit{semantic foundations} of con
 \section[Objectives, Scope, and Approach]{Objectives, Scope, and Approach}
 \label{sec:intro_objectives}
 
-The objective of this thesis is to design and implement the semantic foundations needed to make enterprise data accessible through a conversational agent, and to verify in a real domain what these foundations make possible and what they leave open.
-The work starts from building the Material Planning engine and builds on it a semantic layer, a representation of the domain knowledge, and a conversational agent bound to the semantic layer, together with the organizational roles needed to maintain them.
-
-The work is guided by three research questions:
+The objective of this thesis is to build, in a real domain, the chain that leads from operational data to a conversational interface, and to verify what the semantic foundations of this chain make possible and what they leave open.
+In particular, the work pursues four specific objectives:
 \begin{enumerate}
-    \item[\textbf{RQ1}] How can a semantic layer turn the output of an operational calculation engine into certified business definitions that can be used consistently by both business users and AI agents?
-    \item[\textbf{RQ2}] To what extent does binding an LLM agent to a semantic layer make its answers reliable, and what additional knowledge and mechanisms are needed?
-    \item[\textbf{RQ3}] How can the knowledge of a business domain be represented independently of the tools that use it, and which organizational changes are required to govern it?
+    \item to design and implement the Material Planning engine, which translates demand forecasts into daily gross requirements for ingredients, packaging, and labels;
+    \item to expose the output of the engine through a semantic layer, as a set of certified business definitions used consistently by business users and AI agents;
+    \item to build a conversational agent bound to the semantic layer, and to identify the additional knowledge it needs to answer reliably;
+    \item to describe the knowledge of the domain independently of the tools that use it, and to define the organizational roles needed to govern it.
 \end{enumerate}
 
-To answer these questions, the work follows a case study approach and is limited to a single domain, Material Planning, chosen because of its operational relevance and because its output, the gross material requirement, is well defined but difficult to explore without technical support.
+The work follows a case study approach and is limited to a single domain, Material Planning, chosen because of its operational relevance and because its output, the gross material requirement, is critical for procurement but difficult to explore without technical support.
 The demand forecasting models that feed the engine are described only as far as needed to understand its inputs; their evaluation is outside the scope of this thesis.
 
 The implementation is based on Looker, the business intelligence platform adopted by the company.
@@ -62,7 +61,7 @@ The thesis is organized as follows.
 
 \Cref{chap:context} presents Amadori S.p.A., its vertically integrated supply chain, and the operational constraints that make demand and material planning central to the company, motivating the choice of the use case.
 
-\Cref{chap:demandforecast} describes the source of the data used in the rest of the work: the demand forecasting pipeline, briefly, and the Material Planning engine in detail, including its planning horizons, product types, platform allocation, and Bill of Materials explosion.
+\Cref{chap:demandforecast} briefly describes the demand forecasting pipeline and then presents the Material Planning engine developed in this work: its planning horizons, product types, platform allocation, and Bill of Materials explosion. The output of the engine is the data used in the rest of the thesis.
 
 \Cref{chap:architecture} introduces the architectural and organizational framework of the thesis: data products and data contracts, business glossary and ontologies, the semantic layer, knowledge graphs, active metadata management, and the roles of the Data Office and of the Data \& AI Champions.
 
