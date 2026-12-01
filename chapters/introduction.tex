@@ -14,12 +14,11 @@ When it moves across technical and organizational boundaries, it undergoes what 
 The schemas and classifications of the source systems also determine in advance what can be seen and what remains invisible \cite{bowker1999sorting, kitchin2014data}.
 The result is a structural misalignment between the way data is generated and the way it is consumed for decision-making.
 
-This misalignment is particularly visible in planning at Amadori S.p.A., a vertically integrated Italian agri-food group whose core business is the poultry supply chain (\Cref{chap:context}).
+This misalignment is particularly visible in planning at Amadori S.p.A., a vertically integrated Italian agri-food group whose core business is the poultry supply chain.
 Biological lead times make upstream production rigid, fresh products have a short shelf life, and retail demand changes with promotions, seasons, and holidays.
-In this context, the translation of demand forecasts into the materials needed for production, namely ingredients, packaging, and labels, is a critical step: procurement lead times for these components can span months, and a missing component can stop a production line.
+In this context, the translation of demand forecasts into the materials needed for production is a critical step: procurement lead times for these components can span months, and a missing component can stop a production line.
 At Amadori, this step is performed by the Material Planning engine, which computes daily gross material requirements from the production plan, the demand forecast, and the budget.
 Its output is technically correct, but it is stored in tables whose structure, codes, and calculation rules are known to few people.
-For most planners, answering a new question on material requirements still means asking the central data team.
 
 Large Language Models (LLMs) appear to offer a direct solution: an interface in which users ask questions in natural language and receive answers computed on enterprise data.
 The most immediate implementation, a model that translates questions into SQL over the physical tables (\textit{Text-to-SQL}), has well-known limits.
@@ -33,7 +32,7 @@ This thesis refers to these elements as the \textit{semantic foundations} of con
 \label{sec:intro_objectives}
 
 The objective of this thesis is to design and implement the semantic foundations needed to make enterprise data accessible through a conversational agent, and to verify in a real domain what these foundations make possible and what they leave open.
-The work starts from the output of the Material Planning engine and builds on it a semantic layer, a representation of the domain knowledge, and a conversational agent bound to the semantic layer, together with the organizational roles needed to maintain them.
+The work starts from building the Material Planning engine and builds on it a semantic layer, a representation of the domain knowledge, and a conversational agent bound to the semantic layer, together with the organizational roles needed to maintain them.
 
 The work is guided by three research questions:
 \begin{enumerate}
