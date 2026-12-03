@@ -5,11 +5,11 @@
 \chaptermark{Technological Stack}
 %----------------------------------------------------------------------------------------
 
-This chapter describes the technological stack that implements the architecture introduced in \Cref{chap:architecture}, using the Material Planning domain as a reference case.
+This chapter describes the technological stack that implements the architecture introduced in \Cref{chap:architecture}, using the Material Planning use case as a reference.
 \Cref{fig:techstack_overview} provides an overview of its components: the data platform, where the material requirements are calculated and stored (\Cref{sec:backend_infrastructure});
 the Semantic Layer built with Looker and LookML, which exposes this data as governed business entities (\Cref{sec:looker_lookml});
 the consumers of the Semantic Layer, namely business users through Looker's visual interfaces and the conversational agent discussed in \Cref{chap:conversational_agent};
-and, finally, the OKF representation of the domain ontology and the metadata platform planned as a future governance extension (\Cref{sec:openmetadata_roadmap}).
+and, finally, the OKF representation of the ontology and the metadata platform planned as a future governance extension (\Cref{sec:openmetadata_roadmap}).
 
 \begin{figure}[htbp]
     \centering
@@ -52,7 +52,7 @@ and, finally, the OKF representation of the domain ontology and the metadata pla
         \draw[parrow, gray] ([xshift=15.5mm]bqprod.south) -- ([xshift=15.5mm]bqprod.south |- omd.north);
     \end{tikzpicture}%
     }
-    \caption{Overview of the technological stack for the Material Planning domain. Solid lines show the current prototype setup; dashed elements represent the planned phases (direct Looker--Oracle connection, migration to production BigQuery) and the OpenMetadata governance extension.}
+    \caption{Overview of the technological stack for the Material Planning use case. Solid lines show the current prototype setup; dashed elements represent the planned phases (direct Looker--Oracle connection, migration to production BigQuery) and the OpenMetadata governance extension.}
     \label{fig:techstack_overview}
 \end{figure}
 
@@ -72,7 +72,7 @@ In a first production phase, Looker queries the operational Oracle database dire
 As data models, historical partitions, and ETL routines are progressively refactored and validated, tables are transferred to Google BigQuery,
 and both environments remain active concurrently during the transitional period.
 
-The Material Planning domain illustrates how this strategy is applied in practice. The material requirements calculation described in \Cref{chap:demandforecast}
+The Material Planning use case illustrates how this strategy is applied in practice. The material requirements calculation described in \Cref{chap:demandforecast}
 runs as a nightly batch job on Oracle and populates the core fact table, \texttt{F\_\allowbreak MATERIAL\_\allowbreak PLANNING}.
 Since the direct connection between Looker and Oracle was not yet available during the development of this work, the semantic model was prototyped against a
 BigQuery sandbox project (\texttt{material\_\allowbreak planning\_\allowbreak export}), into which the Oracle output tables were exported manually.
@@ -100,7 +100,7 @@ The business entities and measures exposed to users, reports, and AI interfaces 
 
 \subsection{Architectural best practices and performance optimization}
 Designing a Semantic Layer requires balancing analytical flexibility with computational efficiency.
-When modeling the Material Planning domain in LookML, the following design guidelines were adopted to limit query cost and maintenance effort \cite{googlecloudlookerbp2024};
+When modeling Material Planning in LookML, the following design guidelines were adopted to limit query cost and maintenance effort \cite{googlecloudlookerbp2024};
 their concrete application is shown in the listings of the following subsections:
 \begin{itemize}
     \item \textbf{Pushing transformations upstream:} Complex business logic, recursive allocations, and rolling aggregations are computed
@@ -323,10 +323,10 @@ view: l_art_jde {
 }
 \end{lstlisting}
 
-As documented in \Cref{lst:lookml_master}, \texttt{l\_art\_jde} defines the complete domain dictionary in a single source of truth. The operational role separation is then executed at the model configuration level (\Cref{lst:lookml_model}): the view is instantiated twice—aliased as \texttt{prodotto} and \texttt{materiale}—using explicit join-level field scoping (\texttt{fields: [...]}) to project only the relevant attributes into each respective business namespace.
+As documented in \Cref{lst:lookml_master}, \texttt{l\_art\_jde} defines the complete attribute dictionary in a single source of truth. The operational role separation is then executed at the model configuration level (\Cref{lst:lookml_model}): the view is instantiated twice—aliased as \texttt{prodotto} and \texttt{materiale}—using explicit join-level field scoping (\texttt{fields: [...]}) to project only the relevant attributes into each respective business namespace.
 
 \subsection{Model definition: relational joins and access perimeter}
-The relational orchestration of the Material Planning domain is codified within the LookML model file (\texttt{material\_planning.model.lkml}). The model specifies the active database connection, imports the view definitions, and defines the join topology centered around the primary fact view:
+The relational orchestration of the Material Planning model is codified within the LookML model file (\texttt{material\_planning.model.lkml}). The model specifies the active database connection, imports the view definitions, and defines the join topology centered around the primary fact view:
 
 \begin{lstlisting}[language=SQL, basicstyle=\footnotesize\ttfamily, caption={LookML Model and Explore configuration for Material Planning (simplified excerpt)}, label={lst:lookml_model}]
 connection: "materialplanningbq"
@@ -417,7 +417,7 @@ always_filter: {
 sql_always_where: ${l_um.um} = {% parameter l_um.um_selezionata %} ;;
 \end{lstlisting}
 
-\Cref{fig:looker_explore} shows the resulting consumption surface as presented to business users in the Looker Explore interface. The field picker exposes only business-oriented namespaces derived from view labels and join aliases (e.g., \textit{Materiale}, \textit{Piattaforma/Deposito}, \textit{Linea}, \textit{Famiglia}), while hidden technical fields never appear. Expanding a namespace, such as \textit{Materiale} in the figure, reveals only the few dimensions projected through the join-level \texttt{fields} parameter. The interface is thus the visible counterpart of the curated semantic boundary: the whole Material Planning domain is reduced to a compact catalog of certified fields.
+\Cref{fig:looker_explore} shows the resulting consumption surface as presented to business users in the Looker Explore interface. The field picker exposes only business-oriented namespaces derived from view labels and join aliases (e.g., \textit{Materiale}, \textit{Piattaforma/Deposito}, \textit{Linea}, \textit{Famiglia}), while hidden technical fields never appear. Expanding a namespace, such as \textit{Materiale} in the figure, reveals only the few dimensions projected through the join-level \texttt{fields} parameter. The interface is thus the visible counterpart of the curated semantic boundary: the whole Material Planning use case is reduced to a compact catalog of certified fields.
 
 \begin{figure}[htbp]
     \centering
@@ -485,17 +485,17 @@ How these elements are used by the conversational agent, and how their effect wa
 % SECTION 5.3
 %----------------------------------------------------------------------------------------
 
-\section[Ontology and Metadata Roadmap]{Domain ontology and metadata roadmap:\\ from OKF to OpenMetadata}
+\section[Ontology and Metadata Roadmap]{Ontology and metadata roadmap:\\ from OKF to OpenMetadata}
 \label{sec:openmetadata_roadmap}
 
 Looker centralizes metric governance at the analytical layer. The business definitions, however, are currently codified directly in the LookML files through parameters such as \texttt{description}, \texttt{label}, and \texttt{synonyms}. This makes LookML an executable ``Business Glossary as Code'', but it also limits access to the analytics engineers who work in the version-controlled Git environment, and it covers only the analytical layer rather than the whole data lifecycle. For this reason, the target architecture includes a dedicated metadata management platform, OpenMetadata \cite{openmetadata2026}.
 
-OpenMetadata has not yet been deployed at Amadori. To build and agree on the ontology of the Material Planning domain before choosing the platform that will host it, the domain was first described in the Open Knowledge Format (OKF). This section presents this representation (\Cref{subsec:okf}) and the knowledge graph derived from it (\Cref{subsec:okf_kg}), and then outlines how OpenMetadata is expected to take over the governance of these definitions (\Cref{subsec:okf_openmetadata}).
+OpenMetadata has not yet been deployed at Amadori. To build and agree on the ontology of the Material Planning use case before choosing the platform that will host it, it was first described in the Open Knowledge Format (OKF). This section presents this representation (\Cref{subsec:okf}) and the knowledge graph derived from it (\Cref{subsec:okf_kg}), and then outlines how OpenMetadata is expected to take over the governance of these definitions (\Cref{subsec:okf_openmetadata}).
 
-\subsection{A tool-independent representation of the domain: OKF}
+\subsection{A tool-independent representation of business knowledge: OKF}
 \label{subsec:okf}
 
-The Material Planning domain was described in OKF \cite{googlecloudokf2026, okfspec2026}, an open specification that represents knowledge as a directory of Markdown files with a YAML header. Each file describes one concept; the only mandatory field is its \texttt{type}, and relationships between concepts are expressed as ordinary Markdown links. Each file also uses two optional fields defined by the specification: \texttt{status}, which records the review state of the concept, and, for technical concepts, \texttt{resource}, a URI that identifies the corresponding asset.
+The Material Planning use case was described in OKF \cite{googlecloudokf2026, okfspec2026}, an open specification that represents knowledge as a directory of Markdown files with a YAML header. Each file describes one concept; the only mandatory field is its \texttt{type}, and relationships between concepts are expressed as ordinary Markdown links. Each file also uses two optional fields defined by the specification: \texttt{status}, which records the review state of the concept, and, for technical concepts, \texttt{resource}, a URI that identifies the corresponding asset.
 
 OKF was chosen for two reasons. First, it is readable and editable by business and technical users alike, yet structured enough to be converted into the format required by each consumer: the \texttt{description} and \texttt{synonyms} parameters in LookML, the business terminology in the agent's system instructions (\Cref{sec:system_instructions}), and, in the future, the glossary terms in OpenMetadata. The same definitions, written once, can therefore feed all the layers described in this chapter. Second, it allowed the ontology of the problem (\Cref{sec:business_glossary_ontology}) to be built and agreed with the business independently of the platform that will host it, so that the content does not depend on the tool.
 
@@ -514,7 +514,7 @@ Since every OKF concept has a type and links to other concepts, the bundle can b
 \begin{figure}[p]
     \centering
     \rotatebox{90}{\resizebox{!}{0.9\textwidth}{\input{figures/okf_kg.tex}}}
-    \caption{Knowledge graph generated from the OKF representation of the Material Planning domain. Business concepts (left), intermediate forms of the calculation (center, numbered in execution order), and technical assets (right). Dashed lines link a technical asset to the business concept it exposes.}
+    \caption{Knowledge graph generated from the OKF representation of the Material Planning use case. Business concepts (left), intermediate forms of the calculation (center, numbered in execution order), and technical assets (right). Dashed lines link a technical asset to the business concept it exposes.}
     \label{fig:okf_kg}
 \end{figure}
 
@@ -534,4 +534,4 @@ OpenMetadata is an open-source metadata management platform whose entities are d
 \end{enumerate}
 
 \bigskip
-In summary, the technical architecture adopted at Amadori S.p.A. supports a phased transition from on-premises Oracle toward Google BigQuery, with Looker acting as an in-database Semantic Layer that shields reports and AI interfaces from changes in the underlying storage. The LookML model centralizes metric definitions according to the DRY principle, enforces platform-level access through user attributes, and exposes the Material Planning domain as a curated set of business fields. The ontology of the domain has been described in OKF and converted into a knowledge graph; it provides the content for the business glossary that OpenMetadata, not yet deployed, is expected to host. The next chapter examines how this semantic layer is used by conversational agents through Gemini in Looker.
+In summary, the technical architecture adopted at Amadori S.p.A. supports a phased transition from on-premises Oracle toward Google BigQuery, with Looker acting as an in-database Semantic Layer that shields reports and AI interfaces from changes in the underlying storage. The LookML model centralizes metric definitions according to the DRY principle, enforces platform-level access through user attributes, and exposes Material Planning data as a curated set of business fields. Its ontology has been described in OKF and converted into a knowledge graph; it provides the content for the business glossary that OpenMetadata, not yet deployed, is expected to host. The next chapter examines how this semantic layer is used by conversational agents through Gemini in Looker.
