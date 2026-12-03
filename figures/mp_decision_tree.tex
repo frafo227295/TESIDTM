@@ -1,0 +1,70 @@
+% Material Planning demand decision tree (TikZ version of decision_tree_mp.jpg)
+% Usage: \resizebox{\textwidth}{!}{\input{figures/mp_decision_tree.tex}}
+\begin{tikzpicture}[
+    font=\footnotesize, >={Stealth[length=1.8mm]},
+    node distance=7mm,
+    box/.style={draw, rounded corners=2pt, align=center, inner sep=3pt, minimum height=10mm, fill=white, line width=0.4pt},
+    src/.style={box, text width=42mm},
+    half/.style={box, text width=66mm},
+    wide/.style={box, text width=146mm},
+    dec/.style={box, rounded corners=5mm, fill=black!8, minimum height=8mm, text width=60mm},
+    term/.style={box, fill=black!80, draw=black!80, text=white, minimum height=8mm},
+    arr/.style={->, line width=0.5pt},
+    lbl/.style={font=\scriptsize, fill=white, inner sep=1pt},
+    note/.style={font=\scriptsize, text=black!70}
+]
+    % ---- start -----------------------------------------------------------
+    \node[term, text width=100mm] (start) {\textbf{Day $D$ of the 12-month horizon $\times$ item}};
+
+    % ---- demand sources (chronological) -----------------------------------
+    \node[src, fill=blue!8, below=9mm of start] (fc) {\textbf{2 $\cdot$ Commercial forecast}\\ day 11 -- week 10};
+    \node[src, fill=cyan!10, left=4mm of fc] (plan) {\textbf{1 $\cdot$ Production plan}\\ today -- day 10\\ {\scriptsize platform already assigned}};
+    \node[src, fill=orange!15, right=4mm of fc] (bud) {\textbf{3 $\cdot$ Annual budget}\\ week 11 -- month 12};
+    \path (plan.north) ++(0,4.5mm) coordinate (split);
+    \draw (start.south) -- (start.south |- split);
+    \draw (plan.north |- split) -- (bud.north |- split);
+    \foreach \n in {plan, fc, bud} \draw[arr] (\n.north |- split) -- (\n.north);
+
+    % ---- filters -----------------------------------------------------------
+    \node[wide, below=of fc] (filter) {\textbf{Upstream filters}: drop commercialized (resold) items, which have no BOM; drop obsolete items still present in the budget};
+    \foreach \n in {plan, fc, bud} \draw[arr] (\n.south) -- (\n.south |- filter.north);
+
+    % ---- product archetype -------------------------------------------------
+    \node[dec, below=of filter] (arch) {\textbf{Product archetype?}};
+    \draw[arr] (filter) -- (arch);
+
+    \node[half, anchor=north east] (pfl) at ([shift={(-4mm,-10mm)}]arch.south) {\textbf{PFL} (finished in line)\\ ingredients, packaging, labels\\ $\to$ production platform};
+    \node[half, anchor=north west] (pn) at ([shift={(4mm,-10mm)}]arch.south) {\textbf{PN / PFN} (neutral)\\ PN ingredients, packaging\\ $\to$ production platform\\ PFN labels $\to$ shipping platform\\[2pt]
+        {\scriptsize plan: PFN share from first 10 forecast days}\\[-1pt]
+        {\scriptsize forecast, budget: PFN mapped to parent PN}};
+    \draw[arr] (arch.west) -| node[lbl, left, pos=0.75] {PFL} (pfl.north);
+    \draw[arr] (arch.east) -| node[lbl, right, pos=0.75] {PN / PFN} (pn.north);
+
+    % ---- platform allocation -----------------------------------------------
+    \path (pn.south) ++(0,-11mm) coordinate (drow);
+    \node[half, anchor=north] (prod) at (drow -| pfl) {\textbf{Production driver}\\ history: production batches (\textit{lotti})\\ {\scriptsize plan horizon: platform taken from the plan}};
+    \node[half, anchor=north] (ship) at (drow -| pn) {\textbf{Shipping driver}\\ history: sales dispatches\\ {\scriptsize labels of PFN items only}};
+    \draw[arr] (pfl) -- (prod);
+    \draw[arr] (pn.south) -- node[lbl, right] {labels} (ship.north);
+    \draw[arr] ([xshift=-22mm]pn.south) -- ++(0,-5.5mm) -| node[lbl, pos=0.3] {ingredients, packaging} ([xshift=22mm]prod.north);
+
+    % ---- shared allocation rule ---------------------------------------------
+    \node[wide, below=of prod.south -| filter, anchor=north, fill=black!4] (rule) {%
+        \textbf{Allocation rule shared by both drivers}\\[1pt]
+        {\scriptsize shares on a 12-month history, recalculated monthly and frozen between runs}\\[3pt]
+        \textit{platforms with an open BOM:}\\[1pt]
+        \begin{tabular}{@{}p{40mm}p{52mm}p{40mm}@{}}
+            \centering \textbf{one}\newline 100\% to that platform &
+            \centering \textbf{several}\newline historical share among them\newline {\scriptsize (no history: equal split)} &
+            \centering\arraybackslash \textbf{none}\newline historical distribution of the item
+        \end{tabular}};
+    \draw[arr] (prod.south) -- (prod.south |- rule.north);
+    \draw[arr] (ship.south) -- (ship.south |- rule.north);
+
+    % ---- BOM explosion and output -------------------------------------------
+    \node[wide, below=of rule] (bom) {\textbf{Sequential BOM explosion}: 1.~ingredients BOM $\to$ 2.~packaging and labels BOM};
+    \draw[arr] (rule) -- (bom);
+
+    \node[term, text width=120mm, below=of bom] (out) {\textbf{Daily gross requirement}\\ by destination platform, date, component and unit of measure\\ {\scriptsize with lineage back to the parent finished article}};
+    \draw[arr] (bom) -- (out);
+\end{tikzpicture}
