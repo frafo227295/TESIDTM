@@ -31,21 +31,21 @@ This thesis refers to these elements as the \textit{semantic foundations} of con
 \section[Objectives and Approach]{Objectives and Approach of the Thesis}
 \label{sec:intro_objectives}
 
-The objective of this thesis is to build, in a real domain, the chain that leads from operational data to a conversational interface, and to verify what the semantic foundations of this chain make possible and what they leave open.
+The objective of this thesis is to build, in a real use case, the chain that leads from operational data to a conversational interface, and to verify what the semantic foundations of this chain make possible and what they leave open.
 In particular, the work pursues four specific objectives:
 \begin{enumerate}
     \item to design and implement the Material Planning engine, which translates demand forecasts into daily gross requirements for ingredients, packaging, and labels;
     \item to expose the output of the engine through a semantic layer, as a set of certified business definitions used consistently by business users and AI agents;
     \item to build a conversational agent bound to the semantic layer, and to identify the additional knowledge it needs to answer reliably;
-    \item to describe the knowledge of the domain independently of the tools that use it, and to define the organizational roles needed to govern it.
+    \item to describe the business knowledge of the use case independently of the tools that use it, and to define the organizational roles needed to govern it.
 \end{enumerate}
 
-The work follows a case study approach and is limited to a single domain, Material Planning, chosen because of its operational relevance and because its output, the gross material requirement, is critical for procurement but difficult to explore without technical support.
+The work follows a case study approach and is limited to a single use case, Material Planning, chosen because of its operational relevance and because its output, the gross material requirement, is critical for procurement but difficult to explore without technical support.
 The demand forecasting models that feed the engine are described only as far as needed to understand its inputs; their evaluation is outside the scope of this thesis.
 
 The implementation is based on Looker, the business intelligence platform adopted by the company.
 The semantic layer is written in LookML, Looker's declarative modeling language, and the conversational agent is built with the Conversational Analytics feature of Gemini in Looker, so that the agent can only query the fields and joins defined in the model.
-The domain knowledge is described in the Open Knowledge Format (OKF), a tool-independent representation from which a knowledge graph of the domain is derived.
+The knowledge of the use case is described in the Open Knowledge Format (OKF), a tool-independent representation from which a knowledge graph of its concepts is derived.
 
 %----------------------------------------------------------------------------------------
 \section[Structure of the Thesis]{Structure of the Thesis}
@@ -59,7 +59,7 @@ The thesis is organized as follows.
 
 \Cref{chap:architecture} introduces the architectural and organizational framework of the thesis: data products and data contracts, business glossary and ontologies, the semantic layer, knowledge graphs, active metadata management, and the roles of the Data Office and of the Data \& AI Champions.
 
-\Cref{chap:techstack} describes the implementation of this framework: the data platform and its phased migration, the LookML semantic layer for Material Planning and its use in self-service exploration, and the OKF representation of the domain, with the roadmap towards OpenMetadata.
+\Cref{chap:techstack} describes the implementation of this framework: the data platform and its phased migration, the LookML semantic layer for Material Planning and its use in self-service exploration, and the OKF representation of the use case, with the roadmap towards OpenMetadata.
 
 \Cref{chap:conversational_agent} presents the conversational agent built with Gemini in Looker: the choice of the conversational modality, the system instructions, the verified queries, the iterative tuning of the agent, the limits of its charts, and the impact on the role of the Data Office.
 

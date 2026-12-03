@@ -10,7 +10,7 @@
 \section[Introduction]{Introduction and Business Motivation}
 \label{sec:agent_introduction}
 
-The semantic layer described in \Cref{chap:techstack} gives the Material Planning domain a single, certified definition of its metrics, and the Explore, Looks, and dashboards built on it already allow Data \& AI Champions to answer many questions without the central data team. Self-service exploration, however, still requires users to know the model: which fields to select, which filters to apply, and how to read the result. For business users who need a quick answer to a specific question, this could remain a barrier.
+The semantic layer described in \Cref{chap:techstack} gives the Material Planning use case a single, certified definition of its metrics, and the Explore, Looks, and dashboards built on it already allow Data \& AI Champions to answer many questions without the central data team. Self-service exploration, however, still requires users to know the model: which fields to select, which filters to apply, and how to read the result. For business users who need a quick answer to a specific question, this could remain a barrier.
 
 This chapter describes how the barrier was lowered by introducing a conversational agent built with the Conversational Analytics feature of \textbf{Gemini in Looker}. The agent is not used as a generic Text-to-SQL generator working on raw tables, an approach prone to wrong joins, incorrect aggregations, and hallucinated field names. Instead, it is bound to the LookML model of \Cref{sec:looker_lookml}: it can only use the certified dimensions, measures, and joins of the \texttt{material\_planning} Explore, and every query it produces is compiled by Looker and subject to the same access rules as any other query.
 
@@ -104,7 +104,7 @@ Default Date Filter:
 \section[Verified Queries]{Verified Queries: Teaching the Agent by Example}
 \label{sec:verified_queries}
 
-The system instructions describe the domain through general rules. Looker data agents offer a complementary mechanism: \textbf{verified queries} \cite{googlecloudlookeragents2026}. A verified query pairs a question in natural language with the Explore query that answers it correctly. The developer writes the question and links the URL of an Explore in which fields, filters, and visualization have already been set. These pairs act as reference examples: when a user asks a similar question, the agent can rely on a verified mapping between business terms and the fields and filters of the model, instead of inferring it.
+The system instructions describe the use case through general rules. Looker data agents offer a complementary mechanism: \textbf{verified queries} \cite{googlecloudlookeragents2026}. A verified query pairs a question in natural language with the Explore query that answers it correctly. The developer writes the question and links the URL of an Explore in which fields, filters, and visualization have already been set. These pairs act as reference examples: when a user asks a similar question, the agent can rely on a verified mapping between business terms and the fields and filters of the model, instead of inferring it.
 
 Four verified queries were defined for the Material Planning agent (\Cref{tab:verified_queries}). Each one covers terms or rules that the agent may not derive correctly from the model alone.
 
