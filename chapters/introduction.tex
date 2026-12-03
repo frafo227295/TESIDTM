@@ -28,7 +28,7 @@ The reliability of a conversational interface therefore depends less on the lang
 This thesis refers to these elements as the \textit{semantic foundations} of conversational analytics.
 
 %----------------------------------------------------------------------------------------
-\section[Objectives, Scope, and Approach]{Objectives, Scope, and Approach}
+\section[Objectives and Approach]{Objectives and Approach of the Thesis}
 \label{sec:intro_objectives}
 
 The objective of this thesis is to build, in a real domain, the chain that leads from operational data to a conversational interface, and to verify what the semantic foundations of this chain make possible and what they leave open.
@@ -46,12 +46,6 @@ The demand forecasting models that feed the engine are described only as far as 
 The implementation is based on Looker, the business intelligence platform adopted by the company.
 The semantic layer is written in LookML, Looker's declarative modeling language, and the conversational agent is built with the Conversational Analytics feature of Gemini in Looker, so that the agent can only query the fields and joins defined in the model.
 The domain knowledge is described in the Open Knowledge Format (OKF), a tool-independent representation from which a knowledge graph of the domain is derived.
-
-The results were obtained on a prototype.
-The semantic model and the agent were developed on real data, exported from the on-premises Oracle database into a BigQuery sandbox, while the direct connection between Looker and Oracle was not yet available.
-The agent was refined iteratively, by analyzing its reasoning traces on test questions and correcting either its instructions or the data model.
-The evaluation is therefore qualitative: the thesis shows which errors were found and how they were addressed, but does not measure the agent's accuracy on a predefined set of questions.
-The computation of net requirements and the deployment of a metadata platform are part of the roadmap and are discussed as future work.
 
 %----------------------------------------------------------------------------------------
 \section[Structure of the Thesis]{Structure of the Thesis}
