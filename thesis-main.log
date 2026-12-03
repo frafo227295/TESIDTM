@@ -1,4 +1,4 @@
-This is pdfTeX, Version 3.141592653-2.6-1.40.29 (MiKTeX 26.5) (preloaded format=pdflatex 2026.10.15)  3 DEC 2026 11:44
+This is pdfTeX, Version 3.141592653-2.6-1.40.29 (MiKTeX 26.5) (preloaded format=pdflatex 2026.10.15)  3 DEC 2026 12:17
 entering extended mode
  restricted \write18 enabled.
  file:line:error style messages enabled.
@@ -794,7 +794,7 @@ Overfull \hbox (0.2578pt too wide) in paragraph at lines 19--21
  []
 
 [5]
-<figures/supplychain.png, id=437, 1148.03906pt x 321.45094pt>
+<figures/supplychain.png, id=438, 1148.03906pt x 321.45094pt>
 File: figures/supplychain.png Graphic file (type png)
 <use figures/supplychain.png>
 Package pdftex.def Info: figures/supplychain.png  used on input line 32.
@@ -832,7 +832,7 @@ Overfull \hbox (2.71834pt too wide) in paragraph at lines 83--84
 []\OT1/cmr/m/n/12 The end-to-end ar-chi-tec-ture gov-ern-ing hori-zon rec-on-cil-i-a-tion, prod-uct archetype
  []
 
-<figures/decision_tree_mp.jpg, id=475, 2409.0pt x 1798.72pt>
+<figures/decision_tree_mp.jpg, id=476, 2409.0pt x 1798.72pt>
 File: figures/decision_tree_mp.jpg Graphic file (type jpg)
 <use figures/decision_tree_mp.jpg>
 Package pdftex.def Info: figures/decision_tree_mp.jpg  used on input line 87.
@@ -943,11 +943,6 @@ Chapter 5.
 
 
 ]
-Overfull \hbox (7.31152pt too wide) in paragraph at lines 75--82
-\OT1/cmr/m/n/12 nightly batch job on Or-a-cle and pop-u-lates the core fact ta-ble, \OT1/cmtt/m/n/12 F[]MATERIAL[]PLANNING\OT1/cmr/m/n/12 .
- []
-
-
 Overfull \hbox (2.55606pt too wide) in paragraph at lines 87--87
 \OT1/cmr/bx/n/17.28 the Se-man-tic Layer with Looker and LookML 
  []
@@ -1007,7 +1002,7 @@ Overfull \hbox (5.38866pt too wide) in paragraph at lines 399--400
 
 Package cleveref Info: loaded `english' language definitions on input line 421.
 [34]
-<figures/looker_explore.png, id=872, 1304.875pt x 815.045pt>
+<figures/looker_explore.png, id=873, 1304.875pt x 815.045pt>
 File: figures/looker_explore.png Graphic file (type png)
 <use figures/looker_explore.png>
 Package pdftex.def Info: figures/looker_explore.png  used on input line 424.
@@ -1029,14 +1024,14 @@ Overfull \hbox (11.11743pt too wide) in paragraph at lines 451--452
 \OT1/cmr/m/n/12 vert re-cur-ring op-er-a-tional ques-tions into saved, named an-a-lyt-i-cal views (\OT1/cmr/m/it/12 Looks\OT1/cmr/m/n/12 ),
  []
 
-<figures/looker_selfservice.png, id=886, 1926.19624pt x 816.04875pt>
+<figures/looker_selfservice.png, id=887, 1926.19624pt x 816.04875pt>
 File: figures/looker_selfservice.png Graphic file (type png)
 <use figures/looker_selfservice.png>
 Package pdftex.def Info: figures/looker_selfservice.png  used on input line 458.
 (pdftex.def)             Requested size: 418.25368pt x 177.19032pt.
 Package cleveref Info: loaded `english' language definitions on input line 464.
 [37 <./figures/looker_selfservice.png>]
-<figures/looker_look.png, id=894, 1009.52156pt x 712.16063pt>
+<figures/looker_look.png, id=895, 1009.52156pt x 712.16063pt>
 File: figures/looker_look.png Graphic file (type png)
 <use figures/looker_look.png>
 Package pdftex.def Info: figures/looker_look.png  used on input line 467.
@@ -1045,8 +1040,12 @@ Package cleveref Info: loaded `english' language definitions on input line 473.
  [38 <./figures/looker_look.png>]
 Package cleveref Info: loaded `english' language definitions on input line 494.
  [39]
+Overfull \hbox (0.63737pt too wide) in paragraph at lines 495--495
+[]\OT1/cmr/bx/n/14.4 A tool-independent rep-re-sen-ta-tion of busi-ness knowl-
+ []
+
 Package cleveref Info: loaded `english' language definitions on input line 513.
- [40] (figures/okf_kg.tex
+[40] (figures/okf_kg.tex
 Overfull \hbox (1.54866pt too wide) in paragraph at lines 45--45
  [][]\OT1/cmtt/m/n/8 f[]material[]planning 
  []
@@ -1075,12 +1074,12 @@ Package cleveref Info: loaded `english' language definitions on input line 5.
 ]
 Chapter 6.
 [45]
-<figures/chatwithdashboard.png, id=971, 1444.64719pt x 688.07062pt>
+<figures/chatwithdashboard.png, id=972, 1444.64719pt x 688.07062pt>
 File: figures/chatwithdashboard.png Graphic file (type png)
 <use figures/chatwithdashboard.png>
 Package pdftex.def Info: figures/chatwithdashboard.png  used on input line 35.
 (pdftex.def)             Requested size: 418.25368pt x 199.2099pt.
-<figures/chatwithexplore.png, id=972, 1926.19624pt x 910.40125pt>
+<figures/chatwithexplore.png, id=973, 1926.19624pt x 910.40125pt>
 File: figures/chatwithexplore.png Graphic file (type png)
 <use figures/chatwithexplore.png>
 Package pdftex.def Info: figures/chatwithexplore.png  used on input line 42.
@@ -1105,12 +1104,12 @@ Package cleveref Info: loaded `english' language definitions on input line 152.
  [52]
 Package cleveref Info: loaded `english' language definitions on input line 168.
  [53]
-<figures/agent_chart_single.png, id=1069, 563.85657pt x 278.54062pt>
+<figures/agent_chart_single.png, id=1070, 563.85657pt x 278.54062pt>
 File: figures/agent_chart_single.png Graphic file (type png)
 <use figures/agent_chart_single.png>
 Package pdftex.def Info: figures/agent_chart_single.png  used on input line 182.
 (pdftex.def)             Requested size: 355.51817pt x 175.62602pt.
-<figures/agent_chart_log_empty.png, id=1070, 562.35094pt x 275.52937pt>
+<figures/agent_chart_log_empty.png, id=1071, 562.35094pt x 275.52937pt>
 File: figures/agent_chart_log_empty.png Graphic file (type png)
 <use figures/agent_chart_log_empty.png>
 Package pdftex.def Info: figures/agent_chart_log_empty.png  used on input line 189.
@@ -1238,20 +1237,20 @@ LaTeX2e <2026-06-01>
 L3 programming layer <2026-09-09>
  ***********
 Package rerunfilecheck Info: File `thesis-main.out' has not changed.
-(rerunfilecheck)             Checksum: D8E10B7BE8073869065E61A01FF38A85;11900.
+(rerunfilecheck)             Checksum: EDB44901A1C6076AB11D0EC80E013670;11953.
  ) 
 Here is how much of TeX's memory you used:
  28994 strings out of 467392
  555263 string characters out of 5400778
- 1390437 words of memory out of 5000000
+ 1390512 words of memory out of 5000000
  57376 multiletter control sequences out of 15000+600000
  641956 words of font info for 93 fonts, out of 8000000 for 9000
  1141 hyphenation exceptions out of 8191
  107i,12n,108p,1746b,2493s stack positions out of 10000i,1000n,20000p,200000b,200000s
  <C:\Users\francesca.folli\AppData\Local\MiKTeX\fonts/pk/ljfour/jknappen/ec/dpi600\tctt1000.pk> <C:\Users\francesca.folli\AppData\Local\MiKTeX\fonts/pk/ljfour/jknappen/ec/dpi600\tcrm1200.pk><C:/Users/francesca.folli/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmbx10.pfb><C:/Users/francesca.folli/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmbx12.pfb><C:/Users/francesca.folli/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmbxti10.pfb><C:/Users/francesca.folli/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmcsc10.pfb><C:/Users/francesca.folli/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmmi12.pfb><C:/Users/francesca.folli/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmr10.pfb><C:/Users/francesca.folli/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmr12.pfb><C:/Users/francesca.folli/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmr17.pfb><C:/Users/francesca.folli/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmr6.pfb><C:/Users/francesca.folli/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmr8.pfb><C:/Users/francesca.folli/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmsl12.pfb><C:/Users/francesca.folli/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmsy8.pfb><C:/Users/francesca.folli/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmti10.pfb><C:/Users/francesca.folli/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmti12.pfb><C:/Users/francesca.folli/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmtt10.pfb><C:/Users/francesca.folli/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmtt12.pfb><C:/Users/francesca.folli/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmtt8.pfb><C:/Users/francesca.folli/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/latxfont/lcircle1.pfb>
-Output written on thesis-main.pdf (78 pages, 2877572 bytes).
+Output written on thesis-main.pdf (78 pages, 2877900 bytes).
 PDF statistics:
- 1357 PDF objects out of 1440 (max. 8388607)
+ 1358 PDF objects out of 1440 (max. 8388607)
  468 named destinations out of 1000 (max. 500000)
  466 words of extra memory for PDF output out of 10000 (max. 10000000)
 
