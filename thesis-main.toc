@@ -24,14 +24,14 @@
 \contentsline {section}{\numberline {5.1}Backend Infrastructure}{25}{section.5.1}%
 \contentsline {section}{\numberline {5.2}The Semantic Layer with Looker and LookML}{27}{section.5.2}%
 \contentsline {subsection}{\numberline {5.2.1}Architectural best practices and performance optimization}{27}{subsection.5.2.1}%
-\contentsline {subsection}{\numberline {5.2.2}Centralized governance and the DRY principle in Security Design}{28}{subsection.5.2.2}%
+\contentsline {subsection}{\numberline {5.2.2}Centralized governance and the DRY principle in security design}{28}{subsection.5.2.2}%
 \contentsline {subsection}{\numberline {5.2.3}Implementation: Material Planning fact and master views}{29}{subsection.5.2.3}%
 \contentsline {subsection}{\numberline {5.2.4}Model definition: relational joins and access perimeter}{34}{subsection.5.2.4}%
 \contentsline {paragraph}{Known limitation and planned improvement: units of measure}{36}{section*.6}%
 \contentsline {subsection}{\numberline {5.2.5}Development lifecycle and version control}{37}{subsection.5.2.5}%
 \contentsline {subsection}{\numberline {5.2.6}Semantic modeling for self-service exploration and AI enablement}{38}{subsection.5.2.6}%
-\contentsline {paragraph}{Enabling governed self-service Business Intelligence}{38}{section*.7}%
-\contentsline {paragraph}{Enabling grounded generative AI Agents}{41}{section*.8}%
+\contentsline {paragraph}{Enabling governed self-service business intelligence}{38}{section*.7}%
+\contentsline {paragraph}{Enabling grounded generative AI agents}{41}{section*.8}%
 \contentsline {section}{\numberline {5.3}Ontology and Metadata Roadmap}{41}{section.5.3}%
 \contentsline {subsection}{\numberline {5.3.1}A tool-independent representation of business knowledge: OKF}{42}{subsection.5.3.1}%
 \contentsline {subsection}{\numberline {5.3.2}From OKF to a knowledge graph}{43}{subsection.5.3.2}%
@@ -52,7 +52,7 @@
 \contentsline {paragraph}{What the documentation states}{56}{section*.15}%
 \contentsline {paragraph}{What the tests showed}{56}{section*.16}%
 \contentsline {paragraph}{Implications}{56}{section*.17}%
-\contentsline {section}{\numberline {6.7}Impact on the Data Office}{58}{section.6.7}%
+\contentsline {section}{\numberline {6.7}Impact on the Data Office}{56}{section.6.7}%
 \contentsline {chapter}{\numberline {7}Conclusions}{59}{chapter.7}%
 \contentsline {section}{\numberline {7.1}Summary of the Contributions}{59}{section.7.1}%
 \contentsline {paragraph}{An engine for material requirements}{59}{section*.18}%

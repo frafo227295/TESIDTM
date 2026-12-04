@@ -1,11 +1,11 @@
 \babel@toc {english}{}\relax 
 \addvspace {10\p@ }
 \addvspace {10\p@ }
-\contentsline {figure}{\numberline {2.1}{\ignorespaces The Vertically Integrated Supply Chain Architecture of Amadori S.p.A.}}{6}{figure.2.1}%
+\contentsline {figure}{\numberline {2.1}{\ignorespaces The vertically integrated supply chain architecture of Amadori S.p.A.}}{6}{figure.2.1}%
 \addvspace {10\p@ }
-\contentsline {figure}{\numberline {3.1}{\ignorespaces Material planning demand decision tree: chronological data source selection, product archetype routing (PFL vs. PN/PFN), platform allocation, and sequential BOM explosion.}}{12}{figure.3.1}%
+\contentsline {figure}{\numberline {3.1}{\ignorespaces Material Planning demand decision tree: chronological data source selection, product archetype routing (PFL vs. PN/PFN), platform allocation, and sequential BOM explosion.}}{13}{figure.3.1}%
 \addvspace {10\p@ }
-\contentsline {figure}{\numberline {4.1}{\ignorespaces Functional architecture of the Semantic Layer. Data Products are exposed through governed views enriched with business definitions, combined into governed Explores, and consumed through the same certified definitions by business users and by the conversational agent.}}{19}{figure.4.1}%
+\contentsline {figure}{\numberline {4.1}{\ignorespaces Functional architecture of the semantic layer. Data products are exposed through governed views enriched with business definitions, combined into governed Explores, and consumed through the same certified definitions by business users and by the conversational agent.}}{19}{figure.4.1}%
 \addvspace {10\p@ }
 \contentsline {figure}{\numberline {5.1}{\ignorespaces Overview of the technological stack for the Material Planning use case. Solid lines show the current prototype setup; dashed elements represent the planned phases (direct Looker--Oracle connection, migration to production BigQuery) and the OpenMetadata governance extension.}}{26}{figure.5.1}%
 \contentsline {figure}{\numberline {5.2}{\ignorespaces The \textit {Fabbisogno lordo materiali} Explore in Looker: the field picker exposes only the curated business namespaces defined in the LookML model, while technical identifiers remain hidden.}}{37}{figure.5.2}%
